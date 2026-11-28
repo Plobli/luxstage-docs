@@ -75,7 +75,7 @@ Klick auf **„Slot hinzufügen"** unterhalb der Slot-Liste des Gestells.
 
 ## Notiz pro Slot
 
-Jeder Slot hat ein eigenes **Aufbaunotiz**-Feld (getrennt von der Notiz der Kreisliste für das Einleuchten). Text eintragen, er wird beim Verlassen des Feldes gespeichert.
+Jeder Slot hat ein eigenes **Notiz**-Feld (getrennt von der Notiz der Kreisliste für das Einleuchten). Text eintragen, er wird beim Verlassen des Feldes gespeichert.
 
 ## Notiz hinzufügen
 
