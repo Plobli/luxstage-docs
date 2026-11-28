@@ -7,7 +7,7 @@
 1. Im Setup-Plan den Unter-Tab **Standorte** öffnen
 2. **+ Standort** klicken
 3. Name oben eintragen und **Art** als Chip wählen (z. B. Stativ, Kulisse). Eigene Arten entstehen beim Speichern und stehen danach allen Shows des Mandanten zur Verfügung.
-4. Optional **Ort** und **Hinweis** ausfüllen
+4. Optional **Ort** und **Notiz** ausfüllen
 5. Kreise ablegen oder eintippen: Es gibt nur eine Fläche für Kreise. Dort ziehst du Kreise aus der Seitenliste hinein oder tippst Nummern, Listen oder Bereiche ein, z. B. `17, 18` oder `1-3`. Das Eingabefeld steht immer direkt unter dem letzten Kreis.
 
 Gibt es einen Kreis noch nicht oder gehört er schon zu einem anderen Standort, steht das als Hinweis unter dem Feld. Ein Kreis gehört höchstens zu einem Standort.

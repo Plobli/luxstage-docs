@@ -86,7 +86,7 @@ Alle Felder dieser Bereiche trägst du überall ein. Sie erscheinen in allen App
 
 - **Obermaschinerie:** Name, Zugnummer, Länge, Höhe, Typ, Notiz je Zug; je Gerät Kreis, Position und Notiz. Ein Gerät mit Kreis übernimmt Gerät und Gel vom Kreis.
 - **Gassentürme:** Name, Anzahl Plätze, Notiz je Turm und je Platz.
-- **Standorte:** Name, Art, Ort, Hinweis und zugeordnete Kreise. Ein Kreis gehört zu höchstens einem Standort.
+- **Standorte:** Name, Art, Ort, Notiz und zugeordnete Kreise. Ein Kreis gehört zu höchstens einem Standort.
 - **Aufbaunotizen:** Überschriften, Text und Tabellenzeilen.
 
 ## Show-Daten

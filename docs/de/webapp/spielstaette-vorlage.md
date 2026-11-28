@@ -112,7 +112,7 @@ Die Vorlage speichert neben dem Gel auch die **2. Folie** (Spalte „2. Folie“
 
 ## Standorte in der Vorlage
 
-Der Tab **Standorte** der Vorlage speichert Standorte mit Name, Art, Ort, Hinweis und zugeordneten Kreisen. Die Kreise werden über die **Kreisnummer** zugeordnet.
+Der Tab **Standorte** der Vorlage speichert Standorte mit Name, Art, Ort, Notiz und zugeordneten Kreisen. Die Kreise werden über die **Kreisnummer** zugeordnet.
 
 - Neue Show aus der Vorlage mit Kreis-Import: Die Standorte kommen mit.
 - Bestehende Shows: **„Standorte auf alle Shows anwenden“** ergänzt fehlende Standorte. Vorhandene bleiben unverändert.
