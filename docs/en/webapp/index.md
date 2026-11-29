@@ -22,6 +22,7 @@ The navigation (sidebar on the left or dock at the bottom, configurable under [S
 | **Archive** | Archived shows |
 | **Templates** | Manage venue templates |
 | **Network** | Document the venue's IT infrastructure |
+| **What's new in LuxStage** | New features in the current version (in the dock under “More”) |
 | **Settings** | App settings |
 
 ### Navigation within a show
@@ -35,6 +36,10 @@ Inside a show, the navigation is grouped into three areas, each with a heading:
 | **Media** | Photos, drawing |
 
 In the dock, each area sits in its own pill with its name below. In the collapsed sidebar, a divider separates the areas.
+
+### What's new in LuxStage
+
+After an update, a small yellow dot tells you there is something new: next to “What's new in LuxStage” in the sidebar, or on the “More” button in the dock. Click “What's new in LuxStage” to open an overview on the right. It shows the date at the top and groups the new features by area, for example Lighting plan or Photos. The dot then disappears until the next update. Nothing opens on its own.
 
 ## Getting started
 
