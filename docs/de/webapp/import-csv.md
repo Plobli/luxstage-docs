@@ -22,6 +22,8 @@ Zusätzlich liest der Import die Spalten **Farbe 2**, **Anzahl**, **Prio** und *
 
 Zeilen ohne Kreisnummer werden übersprungen.
 
+Ein Gerät, das du von Hand eingetragen hast, bleibt beim Import erhalten. Steht in der Spalte **Gerät** nur „Dimmer“, überschreibt das kein vorhandenes Gerät. Ist das Feld leer, zeigt der Kreis „Dimmer“ grau als Hinweis. Hat die Bühnen-Vorlage feste Geräte, ergänzt der Haken **Feste Geräte aus Vorlage „…“ ergänzen** leere Geräte-Felder. Mehr dazu unter [Gerät am Kreis](./kanaele#geraet-am-kreis).
+
 ## Verhalten bei bestehenden Kreisen
 
 Der Import **ergänzt und überschreibt gezielt**, statt die komplette Kreisliste zu ersetzen:

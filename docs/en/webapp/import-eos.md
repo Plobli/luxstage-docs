@@ -25,6 +25,8 @@ The merge dialog shows up to five groups:
 - **Address differs** — only shown when a channel already has a DMX address that differs from the export. An arrow icon per channel decides whether the old or new address is applied; "Apply all" / "Apply none" affect all differing addresses at once.
 - **Device differs** — works like "Address differs", but for the fixture name
 
+If the console reports only the console type "Dimmer" for a channel, this never overwrites a fixture you entered. If the field is empty, "Dimmer" appears in grey as a hint. If the stage template has fixed fixtures, the checkbox **Add fixed devices from template "…"** fills empty fixture fields. More under [Fixture on the channel](./channels#fixture-on-the-channel).
+
 ::: tip Existing notes are preserved
 The import deletes nothing: fixtures, colours, and notes remain in all channels. Missing channels are created, no-longer-active ones are only marked inactive. This also applies when re-importing the same show.
 :::

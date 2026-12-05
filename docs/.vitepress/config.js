@@ -91,6 +91,7 @@ export default {
                 { text: 'Archiv', link: '/de/webapp/archiv' },
                 { text: 'Bühnen-Vorlage anlegen', link: '/de/webapp/spielstaette-vorlage' },
                 { text: 'Farben verwalten', link: '/de/webapp/farben' },
+                { text: 'Geräte', link: '/de/webapp/geraete' },
                 { text: 'Einstellungen', link: '/de/webapp/einstellungen' },
               ]
             },
@@ -214,6 +215,7 @@ export default {
                 { text: 'Archive', link: '/en/webapp/archive' },
                 { text: 'Venue Template', link: '/en/webapp/venue-template' },
                 { text: 'Managing Colors', link: '/en/webapp/colors' },
+                { text: 'Fixtures', link: '/en/webapp/fixtures' },
                 { text: 'Settings', link: '/en/webapp/settings' },
               ]
             },

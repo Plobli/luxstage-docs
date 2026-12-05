@@ -65,7 +65,7 @@ Ein Klick auf die Zeile öffnet die Bühnen-Vorlage. Das Menü **⋯** am Ende d
 - **Vordruck (PDF)**: lädt einen leeren Kreislisten-Vordruck dieser Bühnen-Vorlage zum Ausdrucken herunter, z. B. zum handschriftlichen Ausfüllen vor einem [Kreislisten-Scan](./scan-kreisliste)
 - **Löschen …**: löscht die Bühnen-Vorlage nach Rückfrage unwiderruflich. **Warnung:** Der Server prüft nicht, ob diese Vorlage noch von aktiven Shows verwendet wird. Bitte vor dem Löschen sicherstellen, dass keine Show mehr diese Vorlage nutzt.
 
-Darunter stehen unter **Für alle Bühnen** die [Farben](./farben) und die Geräte. Sie gelten in jeder Show, egal welche Bühne.
+Darunter stehen unter **Für alle Bühnen** die [Farben](./farben) und die [Geräte](./geraete). Sie gelten in jeder Show, egal welche Bühne.
 
 Neue Bühnen-Vorlagen legst du mit **Neue Bühnen-Vorlage** unten rechts an oder importierst sie über **Aus CSV importieren**.
 

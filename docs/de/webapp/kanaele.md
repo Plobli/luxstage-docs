@@ -58,7 +58,7 @@ Die Kreise sind nach **Bühnenpositionen** gruppiert (z. B. „FOH BAR LEFT", �
 | **Kreiszahl links** | Klicken → Nummer eingeben|
 | **Dimmer-Adresse rechts** | Klicken → Adresse eingeben |
 | **Gel** | Klicken → Dropdown mit allen Farben erscheint, eigene Farben ganz oben (z. B. „L201 / R371 Full C.T. Blue"). Frost und Diffusion erscheinen schraffiert. Die Liste pflegst du unter [Farben verwalten](/de/webapp/farben). Zusätzlich wählbar: **„No Color"** (kein Farbfilter) oder **Freitext** für eigene Angaben (z. B. „R02" oder „warm weiß") |
-| **Gerät** | Klicken → Gerätebezeichnung eingeben |
+| **Gerät** | Klicken → Gerät aus der Liste wählen oder eintippen, siehe [Gerät am Kreis](#geraet-am-kreis) |
 | **Einleuchtnotiz** | Klicken → Freitext eingeben |
 
 ::: details DMX-Adresse wird automatisch normalisiert
@@ -91,6 +91,51 @@ Die **Kreisnummer** erscheint in drei Farben:
 - **Gelb** – in der Show aktiv (z. B. nach EOS-Import), aber weder Notiz noch Einbauort vorhanden
 
 Dieselbe Legende steht auch als Inline-Hilfe (Hilfe-Icon) neben der Kreistabelle in der App.
+
+## Gerät am Kreis {#geraet-am-kreis}
+
+Das Feld **Gerät** hält fest, was an der Steckdose hängt, zum Beispiel „PAR 64“ oder „Source Four 26°“. Das Lichtpult meldet beim Patch zusätzlich seinen eigenen **Pult-Typ**, etwa „Dimmer“ oder „Mac Viper Performance“. LuxStage speichert beides getrennt.
+
+### Pult-Typ und Gerät
+
+Meldet das Pult nur „Dimmer“ und das Feld **Gerät** ist leer, steht „Dimmer“ **grau** im Feld. Das ist ein Hinweis, mehr nicht: Der graue Eintrag zählt nicht als Gerät und taucht nicht im PDF, auf der Geräte-Seite oder beim Gewicht auf. Der Tooltip erklärt: „Vom Pult gemeldet. Kein Gerät eingetragen.“ Sobald du selbst ein Gerät einträgst, ersetzt es den Hinweis.
+
+Meldet das Pult ein echtes Gerät („Mac Viper Performance“, „Non Dim“), steht es als Gerät im Feld.
+
+### Abgleich mit Pult und CSV
+
+Beim Abgleich mit dem Pult ([Aus EOS importieren](./import-eos), Desktop-App) und beim CSV-Import gilt:
+
+- Ein Pult-Typ „Dimmer“ überschreibt **nie** ein Gerät, das du eingetragen hast. Dein Eintrag „PAR 64“ bleibt.
+- Meldet das Pult ein echtes Gerät, gilt das Pult. So kommt ein Gerätetausch im Pult bei dir an.
+- Nach dem Import kannst du leere Geräte-Felder mit festen Geräten aus der Bühnen-Vorlage füllen lassen, siehe [Vorschläge](#vorschlaege).
+
+### Pult-Gerät umbenennen {#pult-geraet-umbenennen}
+
+Pult-Namen sind oft unpraktisch, etwa „Mac Viper Performance“. Du kannst sie einmal für dein Team umbenennen: Überschreibe den Namen im Feld **Gerät** eines Kreises, der das Pult-Gerät zeigt. Die Meldung **„Gilt für alle …“** bestätigt, dass der neue Name für alle Kreise mit diesem Pult-Gerät in allen Shows gilt. **Rückgängig** nimmt die Umbenennung zurück.
+
+Der **Anzeigename** übersteht jeden Abgleich: Ein neuer Import mit dem Pult behält ihn. Du kannst ihn auch auf der [Geräte-Seite](./geraete) unter **Namen** ändern oder zurücksetzen. Setzt du den Anzeigenamen auf den Pult-Namen, gilt wieder der Pult-Name.
+
+Einträge, die du per Hand an einem Dimmer-Kreis machst, gelten nur für diesen Kreis und ändern keinen Anzeigenamen.
+
+### Vorschläge {#vorschlaege}
+
+Ist das Feld **Gerät** leer und das Pult hat kein echtes Gerät gemeldet, schlägt LuxStage ein Gerät grau vor, zum Beispiel „PAR 64?“. Es steht kursiv mit gepunkteter Linie und einem Fragezeichen. Der Tooltip nennt die Show, aus der der Vorschlag kommt. Mit einem Klick oder der **Pfeiltaste rechts** übernimmst du ihn. Ohne Bestätigung hat der Vorschlag keine Wirkung.
+
+Vorschläge kommen aus der **letzten Show derselben Bühne**: Je Kreis zählt die zuletzt angelegte Show der gleichen Spielort-Vorlage, die an diesem Kreis ein Gerät hat. Archivierte Shows zählen mit. Hat eine Show keine Spielort-Vorlage, gibt es keinen Vorschlag. Du ordnest sie in den Show-Informationen im Feld **Spielort-Vorlage** nachträglich zu. Das ändert nur den Bezug und übernimmt keine Inhalte. Einträge, die du auf der Geräte-Seite als „Kein Gerät“ markiert hast, erscheinen nicht als Vorschlag.
+
+**Feste Geräte aus der Vorlage:** Hat die Bühnen-Vorlage Kreise mit festen Geräten, bieten Pult-Abgleich und Eos-CSV-Import den Haken **Feste Geräte aus Vorlage „…“ ergänzen**. Er ist standardmäßig aus und zeigt vorab, wie viele Kreise betroffen sind. Der Haken füllt nur leere Geräte-Felder.
+
+### Gerät wählen
+
+Beim Tippen im Feld **Gerät** erscheint die Liste **Geräte zur Auswahl**. Die Reihenfolge:
+
+1. Das Gerät vom Pult, wenn eines gemeldet wurde
+2. **Eigene Geräte**: alle Geräte aus deinen Shows und Vorlagen
+3. **GDTF Share**: Geräte aus der offenen GDTF-Sammlung, siehe [Geräte](./geraete#powered-by-gdtf)
+4. Dein getippter Text als **eigenes Gerät**, wenn nichts passt
+
+Wählst du ein Gerät aus GDTF Share, steht im Kreis nur der Gerätename, zum Beispiel „Robin LEDBeam 350“. Den Hersteller siehst du in der Auswahl und auf der Geräte-Seite. Ist GDTF Share gerade nicht erreichbar, kannst du weiter eigene Geräte wählen oder frei tippen.
 
 ## EOS-Import: gelesene Felder
 

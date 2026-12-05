@@ -58,7 +58,7 @@ Channels are grouped by **positions** (e.g. "FOH BATTEN LEFT", "OVERHEAD BATTEN 
 | **Channel number (left)** | Click → enter number |
 | **Dimmer address (right)** | Click → enter address |
 | **Gel** | Click → dropdown with all colors appears, custom colors first (e.g. "L201 / R371 Full C.T. Blue"). Frost and diffusion are shown hatched. Manage the list under [Managing Colors](/en/webapp/colors). Also selectable: **"No Color"** (no filter) or **"Custom"** for free-text entries (e.g. "R02" or "warm white") |
-| **Fixture** | Click → enter fixture name |
+| **Fixture** | Click → choose a fixture from the list or type one, see [Fixture on the channel](#fixture-on-the-channel) |
 | **Lighting note** | Click → enter free text |
 
 ::: details DMX address is normalized automatically
@@ -91,6 +91,51 @@ The **channel number** appears in three colours:
 - **Yellow** – active in the show (e.g. after an EOS import), but neither a note nor an installation spot is set yet
 
 The same legend is also available as inline help (help icon) next to the channel table in the app.
+
+## Fixture on the channel {#fixture-on-the-channel}
+
+The **Fixture** field records what hangs on the outlet, for example "PAR 64" or "Source Four 26°". When the console patches, it also reports its own **console type**, such as "Dimmer" or "Mac Viper Performance". LuxStage stores both separately.
+
+### Console type and fixture
+
+If the console reports only "Dimmer" and the **Fixture** field is empty, "Dimmer" appears in **grey** in the field. It is only a hint: the grey entry does not count as a fixture and does not appear in the PDF, on the Fixtures page or in the weight. The tooltip explains: "Reported by the desk. No device entered." As soon as you enter a fixture yourself, it replaces the hint.
+
+If the console reports a real fixture ("Mac Viper Performance", "Non Dim"), it appears in the field as the fixture.
+
+### Syncing with the console and CSV
+
+When you sync with the console ([Import from EOS](./import-eos), desktop app) or import a CSV:
+
+- A console type "Dimmer" **never** overwrites a fixture you entered. Your "PAR 64" stays.
+- If the console reports a real fixture, the console wins. A fixture swap on the console reaches you.
+- After the import you can have empty fixture fields filled with fixed fixtures from the stage template, see [Suggestions](#suggestions).
+
+### Renaming a console fixture {#renaming-a-console-fixture}
+
+Console names are often impractical, such as "Mac Viper Performance". You can rename them once for your team: overwrite the name in the **Fixture** field of a channel that shows the console fixture. The message **"Applies to all …"** confirms that the new name applies to all channels with this console fixture in all shows. **Undo** takes the rename back.
+
+The **display name** survives every sync: a new import from the console keeps it. You can also change or reset it on the [Fixtures page](./fixtures) under **Names**. If you set the display name to the console name, the console name applies again.
+
+Entries you make by hand on a dimmer channel apply to that channel only and don't change a display name.
+
+### Suggestions {#suggestions}
+
+If the **Fixture** field is empty and the console has not reported a real fixture, LuxStage suggests a fixture in grey, for example "PAR 64?". It appears in italics with a dotted underline and a question mark. The tooltip names the show the suggestion comes from. Accept it with a click or the **right arrow key**. Without your confirmation the suggestion has no effect.
+
+Suggestions come from the **last show on the same stage**: for each channel, the most recently created show with the same venue template that has a fixture on that channel counts. Archived shows count too. If a show has no venue template, there is no suggestion. You can assign one later in the show info, in the **Venue template** field. That changes only the link and copies no content. Entries you marked as "Not a fixture" on the Fixtures page don't appear as suggestions.
+
+**Fixed devices from the template:** If the stage template has channels with fixed fixtures, the console sync and the Eos CSV import offer the checkbox **Add fixed devices from template "…"**. It is off by default and shows beforehand how many channels are affected. The checkbox fills empty fixture fields only.
+
+### Choosing a fixture
+
+When you type in the **Fixture** field, the list **Fixtures to choose from** appears. The order:
+
+1. The fixture from the console, if one was reported
+2. **Your fixtures**: all fixtures from your shows and templates
+3. **GDTF Share**: fixtures from the open GDTF collection, see [Fixtures](./fixtures#powered-by-gdtf)
+4. Your typed text as **your own fixture**, if nothing fits
+
+If you choose a fixture from GDTF Share, the channel shows only the fixture name, for example "Robin LEDBeam 350". You see the manufacturer in the list and on the Fixtures page. If GDTF Share is not reachable right now, you can still choose your own fixtures or type freely.
 
 ## EOS import: fields read
 

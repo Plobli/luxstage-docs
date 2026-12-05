@@ -25,6 +25,8 @@ Der Merge-Dialog zeigt bis zu fünf Gruppen:
 - **Adresse weicht ab** — nur sichtbar, wenn ein Kreis bereits eine DMX-Adresse hat, die vom Export abweicht. Ein Pfeil-Symbol pro Kreis legt fest, ob die alte oder die neue Adresse übernommen wird; „Alle übernehmen" / „Keine übernehmen" gelten für alle abweichenden Adressen auf einmal.
 - **Gerät weicht ab** — funktioniert wie „Adresse weicht ab", nur für die Gerätebezeichnung
 
+Meldet das Pult für einen Kreis nur den Pult-Typ „Dimmer“, überschreibt das nie ein Gerät, das du eingetragen hast. Ist das Feld leer, steht „Dimmer“ grau als Hinweis. Hat die Bühnen-Vorlage feste Geräte, ergänzt der Haken **Feste Geräte aus Vorlage „…“ ergänzen** leere Geräte-Felder. Mehr dazu unter [Gerät am Kreis](./kanaele#geraet-am-kreis).
+
 ::: tip Bestehende Notizen bleiben erhalten
 Der Import löscht nichts: Geräte, Farben und Notizen bleiben in allen Kreisen erhalten. Fehlende Kreise werden neu angelegt, nicht mehr aktive nur als inaktiv markiert. Das gilt auch beim wiederholten Import (Re-Import) derselben Show.
 :::

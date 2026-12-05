@@ -20,7 +20,7 @@ The navigation (sidebar on the left or dock at the bottom, configurable under [S
 |------|-------------|
 | **Shows** | Home page – all active shows |
 | **Archive** | Archived shows |
-| **Library** | Manage stage templates |
+| **Library** | Manage stage templates, colors and fixtures |
 | **Network** | Document the venue's IT infrastructure |
 | **What's new in LuxStage** | New features in the current version (in the dock under “More”) |
 | **Settings** | App settings |
