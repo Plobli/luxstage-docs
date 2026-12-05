@@ -1,6 +1,6 @@
 # Aufbaunotizen, Raum & Hinweise
 
-Anders als der Name vermuten lässt, gibt es in der App **keinen einzelnen „Info"-Tab**. Jede Sektion der Spielort-Vorlage erscheint stattdessen als **eigener Eintrag in der Sidebar** der Show — z. B. „Aufbaunotizen", „Raum" oder „Hinweise". Über **„+ Bereich"** lassen sich weitere Sektionen hinzufügen.
+Anders als der Name vermuten lässt, gibt es in der App **keinen einzelnen „Info"-Tab**. Jede Sektion der Bühnen-Vorlage erscheint stattdessen als **eigener Eintrag in der Sidebar** der Show — z. B. „Aufbaunotizen", „Raum" oder „Hinweise". Über **„+ Bereich"** lassen sich weitere Sektionen hinzufügen.
 
 ## Sektionstypen
 

@@ -71,7 +71,7 @@ Platzierst du einen Scheinwerfer auf einer Zugstange (oder einem Gassenturm), me
 
 ## Feste Elemente in der Zeichnung
 
-Elemente, die in der Spielort-Vorlage im Grundriss platziert sind, erscheinen in jeder Show mit dem Vorlagen-Grundriss automatisch an derselben Stelle der Zeichnung. Nur zusätzliche Elemente platzierst du von Hand.
+Elemente, die in der Bühnen-Vorlage im Grundriss platziert sind, erscheinen in jeder Show mit dem Vorlagen-Grundriss automatisch an derselben Stelle der Zeichnung. Nur zusätzliche Elemente platzierst du von Hand.
 
 1. In der Vorlage: Element im Tab **Zeichnung** einmalig platzieren. Ohne Platzierung gilt das Element als ortsveränderlich.
 2. In der Show: Element aus der Vorlage übernehmen — es erscheint automatisch an der richtigen Position.
@@ -82,10 +82,10 @@ Mehrere Bestückungen desselben Zugs legst du als eigene Elemente an (z. B. „Z
 In der Zeichnung blenden vier Schalter **Grundriss**, **Obermaschinerie**, **Kanäle** und **Beschriftung** ein oder aus. Das gilt auch für PNG- und PDF-Export.
 :::
 
-## Als Vorlage speichern
+## Als Bühnen-Vorlage speichern
 
-Über das Lesezeichen-Symbol lässt sich ein Element in die Spielort-Vorlage übernehmen. Auswählbar sind dabei Grundstruktur (immer enthalten) sowie je Scheinwerfer Bühnenposition, Kreisnummer, Gerät und Anmerkungen.
+Über das Lesezeichen-Symbol lässt sich ein Element in die Bühnen-Vorlage übernehmen. Auswählbar sind dabei Grundstruktur (immer enthalten) sowie je Scheinwerfer Bühnenposition, Kreisnummer, Gerät und Anmerkungen.
 
 ::: tip Hinweis
-Elemente aus der Spielort-Vorlage werden beim schnellen Anlegen einer Show nicht automatisch übernommen — nur über den Erstellungs-Assistenten lassen sie sich gezielt einzeln auswählen, oder nachträglich über „Aus Vorlage einfügen…" beim Anlegen eines neuen Elements.
+Elemente aus der Bühnen-Vorlage werden beim schnellen Anlegen einer Show nicht automatisch übernommen — nur über den Erstellungs-Assistenten lassen sie sich gezielt einzeln auswählen, oder nachträglich über „Aus Bühnen-Vorlage einfügen…" beim Anlegen eines neuen Elements.
 :::

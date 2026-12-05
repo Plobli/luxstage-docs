@@ -29,7 +29,7 @@ Der **„Neue Show"**-Button (unten rechts) öffnet ein Dropdown-Menü mit zwei 
 
 Je nach Auswahl durchläuft der Assistent bis zu sechs Schritte:
 
-1. **Vorlage** – bestehende Spielort-Vorlage auswählen oder „Keine Vorlage"
+1. **Vorlage** – bestehende Bühnen-Vorlage auswählen oder „Keine Vorlage"
 2. **Name & Datum** – Name, Datum, optional Spielzeit (z. B. „25/26")
 3. **Bereiche** – Gassentürme und/oder Zugstangen aktivieren; bei gewählter Vorlage zusätzlich deren Abschnitte einzeln auswählen und optional die Kreisliste der Vorlage übernehmen
 4. **Obermaschinerie** (nur wenn Vorlage + Bereich „Zugstangen" aktiv und die Vorlage welche enthält) – einzelne Elemente der Vorlage auswählen

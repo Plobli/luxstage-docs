@@ -4,7 +4,7 @@ LuxStage ist eine App für Beleuchtungsdokumentation am Theater oder auf Events 
 
 ### LuxStage-Server
 
-Der Server verwaltet die Datenbank mit Shows, Vorlagen usw. Außerdem stellt der Server die Web-App bereit, welche über einen beliebigen Browser aufgerufen werden kann.
+Der Server verwaltet die Datenbank mit Shows, Bühnen-Vorlagen usw. Außerdem stellt der Server die Web-App bereit, welche über einen beliebigen Browser aufgerufen werden kann.
 
 LuxStage läuft als gehosteter Service unter [luxstage.app](https://luxstage.app) — ganz ohne eigene Server-Installation. Dein Team testest du einen Monat kostenlos, danach gibt es ein Abo pro Team (siehe [FAQ](/de/faq)). Die Apps sind kostenlos.
 
@@ -30,11 +30,11 @@ Die Desktop-App für Mac und Windows öffnet dein Team in einem eigenen Fenster.
 
 Nach dem [Login](/de/webapp/login) — diese Reihenfolge führt am schnellsten zur ersten Show:
 
-### 1. Spielort-Vorlage anlegen
-[Spielort-Vorlage anlegen](/de/webapp/spielstaette-vorlage) — Kreisstruktur einmal definieren (per CSV-Import oder manuell), bei jeder neuen Produktion sofort verfügbar.
+### 1. Bühnen-Vorlage anlegen
+[Bühnen-Vorlage anlegen](/de/webapp/spielstaette-vorlage) — Kreisstruktur einmal definieren (per CSV-Import oder manuell), bei jeder neuen Produktion sofort verfügbar.
 
 ### 2. Show anlegen
-[Shows](/de/webapp/shows) — neue Show erstellen und optional der Spielort-Vorlage zuordnen. Kreisstruktur und Zeichnung werden automatisch übernommen. Der Assistent fragt dich: „Wie kommen die Kreise herein?“ — vom Pult holen (nur Desktop-App), Eos-Datei importieren, selbst eintragen oder Foto lesen (Beta). Danach prüfst du das Ergebnis und kannst es rückgängig machen.
+[Shows](/de/webapp/shows) — neue Show erstellen und optional der Bühnen-Vorlage zuordnen. Kreisstruktur und Zeichnung werden automatisch übernommen. Der Assistent fragt dich: „Wie kommen die Kreise herein?“ — vom Pult holen (nur Desktop-App), Eos-Datei importieren, selbst eintragen oder Foto lesen (Beta). Danach prüfst du das Ergebnis und kannst es rückgängig machen.
 
 ### 3. Kreise planen & einleuchten
 Fehlen noch Kreise: [Aus EOS importieren](/de/webapp/import-eos) oder [Kreise](/de/webapp/kanaele) manuell befüllen. iOS-App und Web-App sind synchron – alle Beleuchter sehen immer denselben Stand.

@@ -47,4 +47,4 @@ Die Zeichnung zeigt den hinterlegten Bühnenplan der Show. Sie wird in der Web-A
 
 ## Raum, Hinweise & weitere Bereiche
 
-Zusätzliche Bereiche, die in der Spielstätten-Vorlage angelegt wurden (z. B. **Raum** oder **Hinweise**), erscheinen ebenfalls im Bereiche-Menü. Die Notizen bearbeitest du wie im Aufbau-Tab per Lang-Drücken.
+Zusätzliche Bereiche, die in der Bühnen-Vorlage angelegt wurden (z. B. **Raum** oder **Hinweise**), erscheinen ebenfalls im Bereiche-Menü. Die Notizen bearbeitest du wie im Aufbau-Tab per Lang-Drücken.

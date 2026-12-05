@@ -1,6 +1,6 @@
 # Setup Notes, Room & Notices
 
-Despite the name, the app has **no single "Info" tab**. Instead, each section of the venue template appears as its **own entry in the sidebar** of the show — e.g. "Setup Notes", "Room" or "Notices". Use **"+ Section"** to add further sections.
+Despite the name, the app has **no single "Info" tab**. Instead, each section of the stage template appears as its **own entry in the sidebar** of the show — e.g. "Setup Notes", "Room" or "Notices". Use **"+ Section"** to add further sections.
 
 ## Section types
 

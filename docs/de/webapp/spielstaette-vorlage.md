@@ -1,19 +1,19 @@
-# Spielort-Vorlage anlegen
+# Bühnen-Vorlage anlegen
 
-Eine Spielort-Vorlage enthält die feste Kreisstruktur deiner Bühne — Scheinwerfer, DMX-Adressen, Bühnenpositionen und Notiz-Sektionen. Einmal angelegt, kannst du sie bei jeder neuen Produktion mit einem Klick übernehmen.
+Eine Bühnen-Vorlage enthält die feste Kreisstruktur deiner Bühne — Scheinwerfer, DMX-Adressen, Bühnenpositionen und Notiz-Sektionen. Einmal angelegt, kannst du sie bei jeder neuen Produktion mit einem Klick übernehmen.
 
-## Spielort-Vorlage aus CSV importieren
+## Bühnen-Vorlage aus CSV importieren
 
 Die schnellste Methode: eine bestehende Kreisliste als CSV importieren.
 
-1. Navigiere zu **Vorlagen** in der Seitenleiste.
-2. Klicke auf **„CSV hochladen"**.
+1. Navigiere zu **Bibliothek** in der Leiste unten.
+2. Klicke auf **„Aus CSV importieren"**.
 3. Wähle deine CSV-Datei aus (semikolon-getrennt, z. B. aus Excel oder ETC EOS).
-4. Vergib der Spielort-Vorlage einen Namen im Feld **„Name"**.
-5. Klicke auf **„Spielort-Vorlage importieren"**.
+4. Vergib der Bühnen-Vorlage einen Namen im Feld **„Name"**.
+5. Klicke auf **„Bühnen-Vorlage importieren"**.
 6. Schließe den Dialog mit **„Schließen"**.
 
-Die Spielort-Vorlage ist jetzt gespeichert und bei jeder neuen Show verfügbar.
+Die Bühnen-Vorlage ist jetzt gespeichert und bei jeder neuen Show verfügbar.
 
 ## CSV-Format
 
@@ -32,50 +32,54 @@ Die CSV-Datei sollte folgende Spalten enthalten:
 CSV-Exporte aus ETC EOS können direkt importiert werden — aktive Kreise werden automatisch erkannt.
 :::
 
-## Spielort-Vorlage manuell anlegen
+## Bühnen-Vorlage manuell anlegen
 
-Alternativ kannst du eine Spielort-Vorlage auch direkt in LuxStage aufbauen:
+Alternativ kannst du eine Bühnen-Vorlage auch direkt in LuxStage aufbauen:
 
-1. Klicke auf **„Neue Spielort-Vorlage"**.
+1. Klicke auf **„Neue Bühnen-Vorlage"**.
 2. Trage Name und Grunddaten ein.
 3. Füge Kreise manuell hinzu oder importiere sie nachträglich per CSV.
 
-## Spielort-Vorlage umbenennen
+## Bühnen-Vorlage umbenennen
 
-Ein Klick auf das **Stift-Symbol** neben dem Namen öffnet ein Eingabefeld. Name eingeben, mit **Enter** oder Klick außerhalb bestätigen. Alle Shows, die dieser Spielort-Vorlage zugeordnet sind, übernehmen den neuen Namen automatisch.
+Ein Klick auf das **Stift-Symbol** neben dem Namen öffnet ein Eingabefeld. Name eingeben, mit **Enter** oder Klick außerhalb bestätigen. Alle Shows, die dieser Bühnen-Vorlage zugeordnet sind, übernehmen den neuen Namen automatisch.
 
 ## OSC-IP-Adresse
 
-In der Detailansicht einer Spielort-Vorlage gibt es das Feld **OSC-IP**. Hier wird die IP-Adresse der EOS-Lichtsteuerkonsole für diese Bühne eingetragen (z. B. `192.168.1.10`). Das Feld ist optional — leer bedeutet kein OSC.
+In der Detailansicht einer Bühnen-Vorlage gibt es das Feld **OSC-IP**. Hier wird die IP-Adresse der EOS-Lichtsteuerkonsole für diese Bühne eingetragen (z. B. `192.168.1.10`). Das Feld ist optional — leer bedeutet kein OSC.
 
-Die IP-Adresse gilt für alle Benutzer und Geräte, die mit dieser Spielort-Vorlage arbeiten. Die EOS-User-ID wird separat pro Gerät in der iOS-App gesetzt.
+Die IP-Adresse gilt für alle Benutzer und Geräte, die mit dieser Bühnen-Vorlage arbeiten. Die EOS-User-ID wird separat pro Gerät in der iOS-App gesetzt.
 
-## Vorlagen-Übersicht
+## Übersicht der Bibliothek
 
-Die Übersicht zeigt pro Spielort-Vorlage eine eigene **kartenartige Zeile** mit:
+Die Bibliothek zeigt oben alle **Bühnen-Vorlagen** als Liste mit Spalten:
 
-- **Name** der Spielort-Vorlage
-- **Kreisanzahl** — Anzahl der gespeicherten Kreise
-- **OSC-IP** — konfigurierte IP-Adresse (falls vorhanden)
-- **Zuletzt geändert** — Datum der letzten Änderung
+- **Name** der Bühnen-Vorlage
+- **Kreise**: Anzahl der gespeicherten Kreise
+- **OSC-Adresse**: konfigurierte IP-Adresse, falls vorhanden
+- **Geändert**: Datum der letzten Änderung
 
-Jede Karte bietet die Buttons:
+Ein Klick auf die Zeile öffnet die Bühnen-Vorlage. Das Menü **⋯** am Ende der Zeile bietet:
 
-- **„Vordruck (PDF)"** — lädt einen leeren Kreislisten-Vordruck dieser Spielort-Vorlage zum Ausdrucken herunter, z. B. zum handschriftlichen Ausfüllen vor einem [Kreislisten-Scan](./scan-kreisliste)
-- **„Bearbeiten"** — öffnet die Detailansicht der Spielort-Vorlage
-- **„Löschen"** — löscht die Spielort-Vorlage nach Bestätigung unwiderruflich. **Warnung:** Der Server prüft nicht, ob diese Vorlage noch von aktiven Shows verwendet wird. Bitte vor dem Löschen sicherstellen, dass keine Show mehr diese Vorlage nutzt.
+- **Öffnen**: zeigt die Bühnen-Vorlage zum Bearbeiten
+- **Vordruck (PDF)**: lädt einen leeren Kreislisten-Vordruck dieser Bühnen-Vorlage zum Ausdrucken herunter, z. B. zum handschriftlichen Ausfüllen vor einem [Kreislisten-Scan](./scan-kreisliste)
+- **Löschen …**: löscht die Bühnen-Vorlage nach Rückfrage unwiderruflich. **Warnung:** Der Server prüft nicht, ob diese Vorlage noch von aktiven Shows verwendet wird. Bitte vor dem Löschen sicherstellen, dass keine Show mehr diese Vorlage nutzt.
 
-## Spielort-Vorlage bei neuer Produktion verwenden
+Darunter stehen unter **Für alle Bühnen** die [Farben](./farben) und die Geräte. Sie gelten in jeder Show, egal welche Bühne.
 
-Wenn du eine neue Show anlegst, wählst du eine Spielort-Vorlage aus. Die Kreisstruktur und Notiz-Sektionen werden automatisch übernommen — du kannst sie dann pro Show individuell anpassen.
+Neue Bühnen-Vorlagen legst du mit **Neue Bühnen-Vorlage** unten rechts an oder importierst sie über **Aus CSV importieren**.
 
-## Show nachträglich einer Spielort-Vorlage zuordnen
+## Bühnen-Vorlage bei neuer Produktion verwenden
 
-Auf der Show-Karte in der Übersicht öffnet das **Stift-Symbol** einen Dialog zur Vorlagen-Zuordnung. Dort lässt sich die Spielort-Vorlage ändern — die Kreise der Show bleiben dabei unverändert, nur die Metadaten (Bühnenname, OSC-Einstellungen) werden aktualisiert.
+Wenn du eine neue Show anlegst, wählst du eine Bühnen-Vorlage aus. Die Kreisstruktur und Notiz-Sektionen werden automatisch übernommen — du kannst sie dann pro Show individuell anpassen.
+
+## Show nachträglich einer Bühnen-Vorlage zuordnen
+
+Auf der Show-Karte in der Übersicht öffnet das **Stift-Symbol** einen Dialog zur Vorlagen-Zuordnung. Dort lässt sich die Bühnen-Vorlage ändern — die Kreise der Show bleiben dabei unverändert, nur die Metadaten (Bühnenname, OSC-Einstellungen) werden aktualisiert.
 
 ## Änderungen an der Vorlage auf bestehende Shows anwenden
 
-Wurde eine Spielort-Vorlage nachträglich um Abschnitte oder Gassentürme erweitert, lassen sich diese Ergänzungen auf **alle** Shows übertragen, die dieser Vorlage zugeordnet sind:
+Wurde eine Bühnen-Vorlage nachträglich um Abschnitte oder Gassentürme erweitert, lassen sich diese Ergänzungen auf **alle** Shows übertragen, die dieser Vorlage zugeordnet sind:
 
 1. Klick auf **„Auf alle Shows anwenden"** (bei Abschnitten bzw. Gassentürmen)
 2. Der Dialog zeigt die betroffenen Shows namentlich, bevor irgendetwas passiert
@@ -96,7 +100,7 @@ Der Tab **Gruppen** der Vorlage zeigt alle Kreisgruppen (z. B. „Rücklicht“ 
 
 Änderungen an der Vorlage lassen sich aus der Show heraus in die Kreisliste übernehmen:
 
-1. In der Show den Import öffnen (Dialog **„Import-Quelle wählen"**) und **„Aus Vorlage abgleichen"** wählen. Die Option erscheint nur, wenn die Show einer Spielort-Vorlage zugeordnet ist.
+1. In der Show den Import öffnen (Dialog **„Import-Quelle wählen"**) und **„Mit Bühnen-Vorlage abgleichen"** wählen. Die Option erscheint nur, wenn die Show einer Bühnen-Vorlage zugeordnet ist.
 2. Der Vergleich zeigt, was sich ändert: **Geräte geändert**, **Adressen geändert**, **Anzahl geändert** und **Neue Kreise (nur in Vorlage)**.
 3. Die Auswahl startet leer. Gewünschte Änderungen anhaken und auf **„Übernehmen"** klicken.
 

@@ -49,4 +49,4 @@ Anlegen, Löschen und Sortieren ändert die Struktur. Dafür tippst du in der **
 
 ## Nicht in den Apps
 
-Zeichnung bearbeiten, Massenbearbeitung, Show duplizieren oder endgültig löschen, Import und Vorlagen-Verwaltung bleiben der Web-App vorbehalten.
+Zeichnung bearbeiten, Massenbearbeitung, Show duplizieren oder endgültig löschen, Import und Bibliothek bleiben der Web-App vorbehalten.

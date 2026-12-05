@@ -9,7 +9,7 @@ LuxStage runs in the browser on Mac, Windows, iPad or any other device.
 - Upload photos and assign them to channels
 - Store a stage drawing
 - Export channel plan as PDF
-- Venue templates for recurring production locations
+- Stage templates for recurring production locations
 - Version history and archiving
 
 ## Navigation
@@ -20,7 +20,7 @@ The navigation (sidebar on the left or dock at the bottom, configurable under [S
 |------|-------------|
 | **Shows** | Home page – all active shows |
 | **Archive** | Archived shows |
-| **Templates** | Manage venue templates |
+| **Library** | Manage stage templates |
 | **Network** | Document the venue's IT infrastructure |
 | **What's new in LuxStage** | New features in the current version (in the dock under “More”) |
 | **Settings** | App settings |
@@ -44,7 +44,7 @@ After an update, a small yellow dot tells you there is something new: next to �
 ## Getting started
 
 - [Shows](./shows) — create and open shows
-- [Venue Template](./venue-template) — define a channel structure once
+- [Stage Template](./venue-template) — define a channel structure once
 - [Channels](./channels) — maintain the channel plan (app sidebar: "Channel list")
 - [Photos](./photos) — visual documentation
 - [Drawing](./floor-plan) — store the stage plan

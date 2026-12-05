@@ -3,7 +3,7 @@
 Neben dem [EOS-Import](./import-eos) und dem [CSV-Import](./import-csv) gibt es einen dritten Weg, eine Kreisliste zu befüllen: ein Foto einer ausgefüllten Kreisliste hochladen und per KI automatisch auslesen lassen.
 
 ::: tip Vordruck herunterladen
-Für den Scan eignet sich am besten der Kreislisten-Vordruck. Diesen vorher unter **Vorlagen** herunterladen und ausdrucken, ausfüllen (z. B. per Hand am Aufbautag) und danach fotografieren. Eine komplett handschriftliche Liste ohne Vordruck funktioniert ebenfalls.
+Für den Scan eignet sich am besten der Kreislisten-Vordruck. Diesen vorher in der **Bibliothek** herunterladen und ausdrucken, ausfüllen (z. B. per Hand am Aufbautag) und danach fotografieren. Eine komplett handschriftliche Liste ohne Vordruck funktioniert ebenfalls.
 :::
 
 ## Foto hochladen

@@ -3,7 +3,7 @@
 In addition to the [EOS import](./import-eos) and [CSV import](./import-csv), there's a third way to fill in a channel list: upload a photo of a filled-out channel list and have it read automatically by AI.
 
 ::: tip Download the template first
-The channel list template works best for scanning. Download and print it under **Templates**, fill it in (e.g. by hand on setup day), and then photograph it. A fully handwritten list without a template also works.
+The channel list template works best for scanning. Download and print it in the **Library**, fill it in (e.g. by hand on setup day), and then photograph it. A fully handwritten list without a template also works.
 :::
 
 ## Upload a photo

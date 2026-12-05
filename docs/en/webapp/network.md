@@ -1,6 +1,6 @@
 # Network
 
-The **Network** tab documents a venue's IT infrastructure — network outlets, devices, switches and their cabling — independent of shows and venue templates.
+The **Network** tab documents a venue's IT infrastructure — network outlets, devices, switches and their cabling — independent of shows and stage templates.
 
 ## Elements
 

@@ -1,19 +1,19 @@
-# Venue Template
+# Stage Template
 
-A venue template contains the fixed channel structure of your stage — fixtures, DMX addresses, positions and note sections. Once created, you can apply it to any new production with a single click.
+A stage template contains the fixed channel structure of your stage — fixtures, DMX addresses, positions and note sections. Once created, you can apply it to any new production with a single click.
 
-## Import a venue template from CSV
+## Import a stage template from CSV
 
 The fastest method: import an existing channel list as a CSV file.
 
-1. Navigate to **Templates** in the sidebar.
-2. Click **"Upload CSV"**.
+1. Navigate to **Library** in the bar at the bottom.
+2. Click **"Import from CSV"**.
 3. Select your CSV file (semicolon-separated, e.g. from Excel or ETC EOS).
-4. Enter a name for the venue template in the **"Name"** field.
-5. Click **"Import venue template"**.
+4. Enter a name for the stage template in the **"Name"** field.
+5. Click **"Import stage template"**.
 6. Close the dialog with **"Close"**.
 
-The venue template is now saved and available for every new show.
+The stage template is now saved and available for every new show.
 
 ## CSV format
 
@@ -32,59 +32,63 @@ The CSV file should contain the following columns:
 CSV exports from ETC EOS can be imported directly — active channels are recognised automatically.
 :::
 
-## Create a venue template manually
+## Create a stage template manually
 
-Alternatively, you can build a venue template directly in LuxStage:
+Alternatively, you can build a stage template directly in LuxStage:
 
-1. Click **"New venue template"**.
+1. Click **"New stage template"**.
 2. Enter name and basic data.
 3. Add channels manually or import them later via CSV.
 
-## Rename a venue template
+## Rename a stage template
 
-Click the **pencil icon** next to the name to open an input field. Enter the new name, then confirm with **Enter** or by clicking outside. All shows assigned to this venue template will automatically adopt the new name.
+Click the **pencil icon** next to the name to open an input field. Enter the new name, then confirm with **Enter** or by clicking outside. All shows assigned to this stage template will automatically adopt the new name.
 
 ## OSC IP address
 
-The detail view of a venue template includes the **OSC IP** field. Enter the IP address of the EOS lighting console for this stage here (e.g. `192.168.1.10`). The field is optional — leaving it empty means no OSC.
+The detail view of a stage template includes the **OSC IP** field. Enter the IP address of the EOS lighting console for this stage here (e.g. `192.168.1.10`). The field is optional — leaving it empty means no OSC.
 
-The IP address applies to all users and devices working with this venue template. The EOS User ID is set separately per device in the iOS app.
+The IP address applies to all users and devices working with this stage template. The EOS User ID is set separately per device in the iOS app.
 
-## Templates overview
+## Library overview
 
-The overview shows each venue template as its own **card** (not a list/table layout) with:
+The Library lists all **stage templates** at the top, in columns:
 
-- **Name** of the venue template
-- **Channel count** — number of stored channels
-- **OSC IP** — configured IP address (if set)
-- **Last modified** — date of the last change
+- **Name** of the stage template
+- **Channels**: number of stored channels
+- **OSC address**: configured IP address, if set
+- **Changed**: date of the last change
 
-Each card offers the buttons:
+Click a row to open the stage template. The **⋯** menu at the end of the row offers:
 
-- **"Blank form (PDF)"** — downloads a blank, printable channel list for this venue template, e.g. for filling in by hand before a [channel list scan](./scan-channel-list)
-- **"Edit"** — opens the venue template's detail view
-- **"Delete"** — permanently deletes the venue template after confirmation
+- **Open**: shows the stage template for editing
+- **Blank form (PDF)**: downloads a blank, printable channel list for this stage template, e.g. for filling in by hand before a [channel list scan](./scan-channel-list)
+- **Delete …**: permanently deletes the stage template after confirmation
+
+Below, under **For all stages**, you find the [colors](./colors) and devices. They apply in every show, whatever the stage.
+
+Create new stage templates with **New stage template** at the bottom right, or import them with **Import from CSV**.
 
 ## Setup (Lighting Towers & Battens)
 
-The venue template also stores the physical stage structure:
+The stage template also stores the physical stage structure:
 
 - **Lighting Towers** – slots for fixtures
 - **Fly System** – battens, trusses, and point hoists with positionable fixtures
 
 These can be added directly to the template and are then optionally inherited when creating a new show.
 
-## Use a venue template for a new production
+## Use a stage template for a new production
 
-When creating a new show, select a venue template. The channel structure and note sections are automatically inherited — you can then customise them individually per show.
+When creating a new show, select a stage template. The channel structure and note sections are automatically inherited — you can then customise them individually per show.
 
-## Assign a show to a venue template afterwards
+## Assign a show to a stage template afterwards
 
-On the show card in the overview, the **pencil icon** opens a dialog for template assignment. The venue template can be changed there — the show's channels remain unchanged; only the metadata (venue name, OSC settings) is updated.
+On the show card in the overview, the **pencil icon** opens a dialog for template assignment. The stage template can be changed there — the show's channels remain unchanged; only the metadata (venue name, OSC settings) is updated.
 
 ## Apply template changes to existing shows
 
-If a venue template was later extended with sections or lighting towers, these additions can be applied to **all** shows assigned to that template:
+If a stage template was later extended with sections or lighting towers, these additions can be applied to **all** shows assigned to that template:
 
 1. Click **"Apply to all shows"** (for sections or lighting towers)
 2. The dialog names the affected shows before anything happens
@@ -105,7 +109,7 @@ The template's **Groups** tab lists all circuit groups (e.g. "Backlight" = 137-1
 
 Template changes can be applied to the channel list from within the show:
 
-1. In the show, open the import (dialog **"Choose import source"**) and select **"Compare with template"**. The option only appears if the show is assigned to a venue template.
+1. In the show, open the import (dialog **"Choose import source"**) and select **"Compare with stage template"**. The option only appears if the show is assigned to a stage template.
 2. The comparison shows what changes: **Devices changed**, **Addresses changed**, **Quantity changed** and **New channels (only in template)**.
 3. The selection starts empty. Tick the changes you want and click **"Apply"**.
 

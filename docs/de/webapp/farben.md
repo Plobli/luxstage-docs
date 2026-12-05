@@ -1,10 +1,10 @@
 # Farben verwalten
 
-Die Vorlage **Farben** enthält alle Farbfilter deines Hauses: die mitgelieferten Lee- und Rosco-Filter und eigene Farben, zum Beispiel einen Frost-Filter aus deinem Lager. Die Farben gelten für alle Bühnen, alle Shows und alle PDFs.
+Der Eintrag **Farben** in der Bibliothek enthält alle Farbfilter deines Hauses: die mitgelieferten Lee- und Rosco-Filter und eigene Farben, zum Beispiel einen Frost-Filter aus deinem Lager. Die Farben gelten für alle Bühnen, alle Shows und alle PDFs.
 
 ## Öffnen
 
-Unter **Vorlagen** steht der Eintrag **Farben** unterhalb der Bühnen-Vorlagen. Ein Klick öffnet die Liste.
+In der **Bibliothek** steht der Eintrag **Farben** unter „Für alle Bühnen“. Ein Klick öffnet die Liste.
 
 ## Liste durchsuchen
 

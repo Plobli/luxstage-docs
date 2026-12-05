@@ -3,7 +3,7 @@
 Alle Daten einer Show liegen an einer Stelle: auf deinem LuxStage-Server. Web-App, Desktop-App, iOS- und Android-App sind nur verschiedene Fenster auf dieselbe Show. Was du an einer Stelle einträgst, sehen alle anderen nach dem nächsten Abgleich.
 
 <div class="datenfluss">
-<svg viewBox="0 0 720 300" role="img" aria-label="Eingabe in Web-App, Desktop-App, iOS und Android fließt in die Show auf dem Server. Von dort erscheint sie in den Apps, im PDF-Einleuchtplan, im CSV-Export und in der Spielstätten-Vorlage.">
+<svg viewBox="0 0 720 300" role="img" aria-label="Eingabe in Web-App, Desktop-App, iOS und Android fließt in die Show auf dem Server. Von dort erscheint sie in den Apps, im PDF-Einleuchtplan, im CSV-Export und in der Bühnen-Vorlage.">
   <g class="df-box">
     <rect x="10" y="30" width="190" height="52" rx="10"/><text x="105" y="61">Web-App · Desktop</text>
     <rect x="10" y="124" width="190" height="52" rx="10"/><text x="105" y="155">iPhone · iPad</text>
@@ -18,7 +18,7 @@ Alle Daten einer Show liegen an einer Stelle: auf deinem LuxStage-Server. Web-Ap
     <rect x="520" y="10" width="190" height="52" rx="10"/><text x="615" y="41">Alle Apps</text>
     <rect x="520" y="86" width="190" height="52" rx="10"/><text x="615" y="117">PDF Einleuchtplan</text>
     <rect x="520" y="162" width="190" height="52" rx="10"/><text x="615" y="193">CSV-Export</text>
-    <rect x="520" y="238" width="190" height="52" rx="10"/><text x="615" y="269">Spielstätten-Vorlage</text>
+    <rect x="520" y="238" width="190" height="52" rx="10"/><text x="615" y="269">Bühnen-Vorlage</text>
   </g>
   <g class="df-line">
     <path d="M200 56 C235 56 235 130 265 135"/><path d="M200 150 L265 150"/><path d="M200 244 C235 244 235 170 265 165"/>
@@ -102,9 +102,9 @@ Alle Felder dieser Bereiche trägst du überall ein. Sie erscheinen in allen App
 ## Nur in der Web-App
 
 - **[Aus EOS importieren](/de/webapp/import-eos)** und **[CSV importieren](/de/webapp/import-csv)**. Beim EOS-Import wählst du, welche Pult-Felder in die Einleuchtnotiz gehen. Alle übrigen Pult-Felder siehst du nur in der Web-App beim Überfahren des Geräts.
-- **[Spielstätten-Vorlage](/de/webapp/spielstaette-vorlage)** bearbeiten. Die Apps nutzen die Vorlage beim Anlegen einer Show.
+- **[Bühnen-Vorlage](/de/webapp/spielstaette-vorlage)** bearbeiten. Die Apps nutzen die Vorlage beim Anlegen einer Show.
 
-## Was die Spielstätten-Vorlage übernimmt
+## Was die Bühnen-Vorlage übernimmt
 
 Eine Vorlage überträgt die feste Ausstattung einer Spielstätte in jede neue Show:
 

@@ -9,7 +9,7 @@ LuxStage läuft im Browser auf Mac, Windows, iPad oder jedem anderen Gerät.
 - Fotos hochladen und Kreisen zuordnen
 - Bühnenzeichnung hinterlegen
 - Kreisplan als PDF exportieren
-- Spielort-Vorlagen für wiederkehrende Produktionsorte
+- Bühnen-Vorlagen für wiederkehrende Produktionsorte
 - Versionsverlauf und Archivierung
 
 ## Navigation
@@ -20,7 +20,7 @@ Die Navigation (Seitenleiste links oder Dock am unteren Rand, einstellbar unter 
 |---------|--------------|
 | **Shows** | Startseite – alle aktiven Shows |
 | **Archiv** | Archivierte Shows |
-| **Vorlagen** | Spielort-Vorlagen verwalten |
+| **Bibliothek** | Bühnen-Vorlagen, Farben und Geräte verwalten |
 | **Netzwerk** | IT-Infrastruktur der Spielstätte dokumentieren |
 | **Neu in LuxStage** | Neuerungen der aktuellen Version (im Dock unter „Mehr“) |
 | **Einstellungen** | App-Einstellungen |
@@ -45,7 +45,7 @@ Nach einem Update zeigt ein kleiner gelber Punkt, dass es Neues gibt: in der Sei
 ## Einstieg
 
 - [Shows](./shows) — Shows anlegen und öffnen
-- [Spielort-Vorlage anlegen](./spielstaette-vorlage) — Struktur einmalig definieren
+- [Bühnen-Vorlage anlegen](./spielstaette-vorlage) — Struktur einmalig definieren
 - [Kreise](./kanaele) — Kreisplan pflegen (App-Sidebar: „Kreisliste")
 - [Fotos](./fotos) — Visuelle Dokumentation
 - [Zeichnung](./grundriss) — Bühnenplan hinterlegen

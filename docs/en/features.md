@@ -58,7 +58,7 @@ WYSIWYG editor with formatting options — bold, italic, heading, bullet list, n
 In addition to free text: self-definable fields per section for height specifications or positions with measurements, including an optional unit.
 
 **Freely addable sections**
-Each venue template brings its own default sections — "Setup", "Notes" and more. You can also add your own sections (text or fields) per show.
+Each stage template brings its own default sections — "Setup", "Notes" and more. You can also add your own sections (text or fields) per show.
 
 **Live synchronisation**
 Multiple users can edit simultaneously. Changes appear in real time.
@@ -126,7 +126,7 @@ One user edits on a laptop, another checks on an iPhone — both see the same st
 
 ---
 
-## Venue Templates
+## Stage Templates
 
 ### Create once, use always
 
@@ -144,7 +144,7 @@ Save venues with a fixed channel structure as a template — apply it to each ne
 
 ### Keep track of the venue's IT infrastructure
 
-Create network outlets, devices and switches as elements, group them by room, and document their cabling — independent of shows and venue templates.
+Create network outlets, devices and switches as elements, group them by room, and document their cabling — independent of shows and stage templates.
 
 **Interactive topology**
 All elements as freely movable nodes with connection lines. Draw or reconnect connections directly in the graph, auto-arrange new elements, restore a saved layout.

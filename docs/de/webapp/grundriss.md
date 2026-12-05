@@ -77,7 +77,7 @@ Unten links in der Zeichnung zeigt ein Skalierungs-Balken (white bar) die aktuel
 
 Ein Hintergrundbild (z. B. ein Scan des Bühnenplans) kann auf zwei Wegen hinzugefügt werden:
 
-- **Über die Spielort-Vorlage:** Wird in der Spielort-Vorlage hinterlegt und automatisch in alle Shows übernommen
+- **Über die Bühnen-Vorlage:** Wird in der Bühnen-Vorlage hinterlegt und automatisch in alle Shows übernommen
 - **Manuell:** Klick auf das **↑ Upload**-Symbol in der Werkzeugleiste → Bilddatei auswählen
 
 Erlaubte Formate: **PNG, JPG**. Ein PDF-Bühnenplan wird nicht unterstützt und muss vorher umgewandelt werden — bei falschem Format erscheint eine Fehlermeldung.

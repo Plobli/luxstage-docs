@@ -89,7 +89,7 @@ export default {
               text: 'Verwaltung',
               items: [
                 { text: 'Archiv', link: '/de/webapp/archiv' },
-                { text: 'Spielstätten-Vorlage anlegen', link: '/de/webapp/spielstaette-vorlage' },
+                { text: 'Bühnen-Vorlage anlegen', link: '/de/webapp/spielstaette-vorlage' },
                 { text: 'Farben verwalten', link: '/de/webapp/farben' },
                 { text: 'Einstellungen', link: '/de/webapp/einstellungen' },
               ]

@@ -22,6 +22,6 @@ Theatre and lighting terms as used in LuxStage.
 
 **Slot** — A single spot on a lighting tower that a channel can be assigned to.
 
-**Venue template** — A reusable template with a fixed channel structure for a stage or venue, which can be applied to any new show.
+**Stage template** — A reusable template with a fixed channel structure for a stage or venue, which can be applied to any new show.
 
 **Batten** — A horizontal, usually height-adjustable pipe for hanging fixtures, with freely positionable spots along its length (unlike a lighting tower with fixed slots).

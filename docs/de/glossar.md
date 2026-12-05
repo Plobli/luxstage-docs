@@ -21,6 +21,6 @@ Fachbegriffe aus Theater- und Beleuchtungstechnik, wie sie in LuxStage verwendet
 
 **Slot** — Ein einzelner Platz an einem Gassenturm, dem ein Kreis zugewiesen werden kann.
 
-**Spielort-Vorlage** — Eine wiederverwendbare Vorlage mit fester Kreisstruktur für eine Bühne oder einen Spielort, die bei jeder neuen Show übernommen werden kann.
+**Bühnen-Vorlage** — Eine wiederverwendbare Vorlage mit fester Kreisstruktur für eine Bühne oder einen Spielort, die bei jeder neuen Show übernommen werden kann.
 
 **Zugstange** — Eine horizontale, meist höhenverstellbare Stange zum Hängen von Scheinwerfern, mit frei positionierbaren Positionen entlang der Stange (im Gegensatz zum Gassenturm mit festen Slots).

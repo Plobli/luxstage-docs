@@ -46,7 +46,7 @@ Die Liste bleibt stabil; ein Kreis lässt sich mehrfach platzieren. Die Leiste l
 
 Beim Überschreiben eines belegten Slots fragt die Leiste nicht nach; **Rückgängig** gilt weiter.
 
-**Ohne Leiste** (Vorlagen-Editor, schmale Bildschirme, eingeklappte Leiste):
+**Ohne Leiste** (Bühnen-Vorlage bearbeiten, schmale Bildschirme, eingeklappte Leiste):
 
 1. Bei einem leeren Slot auf **„Kreis zuordnen"** klicken, bei einem belegten Slot auf das **Stift**-Symbol
 2. Im Suchfeld nach Kreisnummer oder Gerät suchen
@@ -81,10 +81,10 @@ Jeder Slot hat ein eigenes **Notiz**-Feld (getrennt von der Notiz der Kreisliste
 
 Am unteren Rand jeder Gestell-Karte lässt sich per Klick auf **„+ Notiz"** ein Freitext-Kommentar hinterlegen.
 
-## Als Vorlage speichern
+## Als Bühnen-Vorlage speichern
 
-Über das Lesezeichen-Symbol lässt sich ein Gestell in die Spielort-Vorlage übernehmen. Auswählbar sind dabei Grundstruktur (immer enthalten), Kreisnummer, Gerät und Gel je Slot.
+Über das Lesezeichen-Symbol lässt sich ein Gestell in die Bühnen-Vorlage übernehmen. Auswählbar sind dabei Grundstruktur (immer enthalten), Kreisnummer, Gerät und Gel je Slot.
 
 ::: tip Hinweis
-Gassentürme aus der Vorlage werden beim schnellen Anlegen einer Show nicht automatisch übernommen — nur über den Erstellungs-Assistenten lassen sie sich gezielt einzeln auswählen, oder nachträglich über „Aus Vorlage einfügen…" beim Anlegen eines neuen Gestells.
+Gassentürme aus der Vorlage werden beim schnellen Anlegen einer Show nicht automatisch übernommen — nur über den Erstellungs-Assistenten lassen sie sich gezielt einzeln auswählen, oder nachträglich über „Aus Bühnen-Vorlage einfügen…" beim Anlegen eines neuen Gestells.
 :::

@@ -4,7 +4,7 @@ The **Colors** template holds every color filter in your house: the bundled Lee 
 
 ## Open it
 
-Under **Templates**, the **Colors** entry sits below the venue templates. Click it to open the list.
+In the **Library**, the **Colors** entry sits below the stage templates. Click it to open the list.
 
 ## Browse the list
 

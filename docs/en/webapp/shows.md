@@ -22,7 +22,7 @@ Shows are grouped by venue, with the venue name as a heading. Shows without an a
 
 Clicking **"New Show"** (button in the bottom right) starts a multi-step wizard. Depending on your choices, it runs through up to six steps:
 
-1. **Template** – select an existing venue template, or "No template"
+1. **Template** – select an existing stage template, or "No template"
 2. **Name & date** – name, date, optional season (e.g. "25/26")
 3. **Areas** – enable lighting towers and/or battens; with a template selected, also pick its sections individually and optionally import the template's channel list
 4. **Lighting towers** (only if a template is selected, the "lighting towers" area is enabled, and the template has any) – pick individual towers from the template
@@ -60,7 +60,7 @@ Simply click on the desired show row. The show opens in the **Channels** tab by 
 
 The **"Edit"** button next to the show name opens a dialog to:
 - Enable/disable areas (lighting towers, battens)
-- Select which sections, towers, or battens from the venue template to include
+- Select which sections, towers, or battens from the stage template to include
 
 ## Change show metadata afterwards
 

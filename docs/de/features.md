@@ -58,7 +58,7 @@ WYSIWYG-Editor mit Formatierungsoptionen — Fettdruck, Kursiv, Überschrift, Au
 Neben freiem Text: selbst definierbare Felder pro Sektion für Höhenangaben oder Bühnenpositionen mit Maßangaben, inklusive optionaler Einheit.
 
 **Frei anlegbare Abschnitte**
-Jede Spielort-Vorlage bringt eigene Standard-Abschnitte mit — „Aufbau", „Hinweise" u.v.m. Zusätzlich lassen sich pro Show eigene Abschnitte (Text oder Felder) anlegen.
+Jede Bühnen-Vorlage bringt eigene Standard-Abschnitte mit — „Aufbau", „Hinweise" u.v.m. Zusätzlich lassen sich pro Show eigene Abschnitte (Text oder Felder) anlegen.
 
 **Live-Synchronisation**
 Mehrere Nutzer können gleichzeitig bearbeiten. Änderungen erscheinen in Echtzeit.
@@ -126,7 +126,7 @@ Ein Nutzer editiert am Laptop, ein anderer prüft auf dem iPhone — beide sehen
 
 ---
 
-## Spielort-Vorlagen
+## Bühnen-Vorlagen
 
 ### Einmal anlegen, immer verwenden
 
@@ -144,7 +144,7 @@ Spielorte mit fester Kreisstruktur einmal als Vorlage speichern — bei jeder ne
 
 ### Die IT-Infrastruktur der Spielstätte im Blick
 
-Netzwerkdosen, Geräte und Switches als Elemente anlegen, nach Räumen gruppieren und ihre Verkabelung dokumentieren — unabhängig von Shows und Spielort-Vorlagen.
+Netzwerkdosen, Geräte und Switches als Elemente anlegen, nach Räumen gruppieren und ihre Verkabelung dokumentieren — unabhängig von Shows und Bühnen-Vorlagen.
 
 **Interaktive Topologie**
 Alle Elemente als frei verschiebbare Knoten mit Verbindungslinien. Verbindungen direkt im Graph ziehen oder umhängen, automatisches Anordnen neuer Elemente, gespeicherte Ansicht wiederherstellen.

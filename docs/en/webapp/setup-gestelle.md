@@ -81,9 +81,9 @@ Each slot has its own **Setup note** field (separate from the channel list note 
 
 At the bottom of each tower card, click **"+ Note"** to add a free-text comment.
 
-## Save as template
+## Save as stage template
 
-The bookmark icon lets you save a tower into the venue template. You can choose to include the base structure (always included), plus channel number, fixture, and colour per slot.
+The bookmark icon lets you save a tower into the stage template. You can choose to include the base structure (always included), plus channel number, fixture, and colour per slot.
 
 ::: tip Note
 Lighting towers from the template are not inherited automatically when quickly creating a show — only the creation wizard lets you select them individually, or you can add them later via "Insert" in the edit dialog.

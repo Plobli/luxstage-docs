@@ -41,12 +41,12 @@ Drag the marker along the batten with the mouse button held down. The position s
 
 Clicking the marker opens a dialog where you can type the **measurement** directly (e.g. 3.25 m, measured per the chosen dimensioning) and add a note about the fixture (e.g. "3m rope, special colour…"). From there you can also jump directly **"To channel →"** in the channel table.
 
-## Save as template
+## Save as stage template
 
-The bookmark icon lets you save an element into the venue template. You can choose to include the base structure (always included), plus position, channel number, fixture, and notes per fixture.
+The bookmark icon lets you save an element into the stage template. You can choose to include the base structure (always included), plus position, channel number, fixture, and notes per fixture.
 
 ::: tip Note
-Elements from the venue template are not inherited automatically when quickly creating a show — only the creation wizard lets you select them individually, or you can add them later via "Insert" in the edit dialog.
+Elements from the stage template are not inherited automatically when quickly creating a show — only the creation wizard lets you select them individually, or you can add them later via "Insert" in the edit dialog.
 :::
 
 ## Remove a fixture
@@ -79,7 +79,7 @@ When you place a fixture on a batten (or lighting tower), the channel remembers 
 
 ## Fixed elements in the drawing
 
-Elements placed on the floor plan in the venue template appear automatically at the same position in every show that uses the template floor plan. Only additional elements need to be placed by hand.
+Elements placed on the floor plan in the stage template appear automatically at the same position in every show that uses the template floor plan. Only additional elements need to be placed by hand.
 
 1. In the template: place the element once in the **Drawing** tab. Without placement it counts as movable.
 2. In the show: add the element from the template — it appears at the right position automatically.

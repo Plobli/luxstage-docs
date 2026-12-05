@@ -1,6 +1,6 @@
 # Netzwerk
 
-Der **Netzwerk**-Tab dokumentiert die IT-Infrastruktur einer Spielstätte — Netzwerkdosen, Geräte, Switches und ihre Verkabelung — unabhängig von Shows und Spielort-Vorlagen.
+Der **Netzwerk**-Tab dokumentiert die IT-Infrastruktur einer Spielstätte — Netzwerkdosen, Geräte, Switches und ihre Verkabelung — unabhängig von Shows und Bühnen-Vorlagen.
 
 ## Elemente
 

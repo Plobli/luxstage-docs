@@ -3,7 +3,7 @@
 All data of a show lives in one place: your LuxStage server. The web app, desktop app, iOS and Android apps are just different windows onto the same show. What you enter in one place, all others see after the next sync.
 
 <div class="datenfluss">
-<svg viewBox="0 0 720 300" role="img" aria-label="Input from the web app, desktop app, iOS and Android flows into the show on the server. From there it appears in the apps, the PDF lighting plan, the CSV export and the venue template.">
+<svg viewBox="0 0 720 300" role="img" aria-label="Input from the web app, desktop app, iOS and Android flows into the show on the server. From there it appears in the apps, the PDF lighting plan, the CSV export and the stage template.">
   <g class="df-box">
     <rect x="10" y="30" width="190" height="52" rx="10"/><text x="105" y="61">Web app · Desktop</text>
     <rect x="10" y="124" width="190" height="52" rx="10"/><text x="105" y="155">iPhone · iPad</text>
@@ -18,7 +18,7 @@ All data of a show lives in one place: your LuxStage server. The web app, deskto
     <rect x="520" y="10" width="190" height="52" rx="10"/><text x="615" y="41">All apps</text>
     <rect x="520" y="86" width="190" height="52" rx="10"/><text x="615" y="117">PDF lighting plan</text>
     <rect x="520" y="162" width="190" height="52" rx="10"/><text x="615" y="193">CSV export</text>
-    <rect x="520" y="238" width="190" height="52" rx="10"/><text x="615" y="269">Venue template</text>
+    <rect x="520" y="238" width="190" height="52" rx="10"/><text x="615" y="269">Stage template</text>
   </g>
   <g class="df-line">
     <path d="M200 56 C235 56 235 130 265 135"/><path d="M200 150 L265 150"/><path d="M200 244 C235 244 235 170 265 165"/>
@@ -102,9 +102,9 @@ You enter all fields of these areas everywhere. They appear in all apps and in t
 ## Web app only
 
 - **[Import from EOS](/en/webapp/import-eos)** and **[Import CSV](/en/webapp/import-csv)**. In the EOS import you choose which console fields go into the lighting note. All other console fields are only visible in the web app when hovering over the fixture.
-- Editing the **[venue template](/en/webapp/venue-template)**. The apps use the template when creating a show.
+- Editing the **[stage template](/en/webapp/venue-template)**. The apps use the template when creating a show.
 
-## What the venue template carries over
+## What the stage template carries over
 
 A template brings the fixed equipment of a venue into every new show:
 
