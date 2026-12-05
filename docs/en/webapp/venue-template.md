@@ -65,7 +65,7 @@ Click a row to open the stage template. The **⋯** menu at the end of the row o
 - **Blank form (PDF)**: downloads a blank, printable channel list for this stage template, e.g. for filling in by hand before a [channel list scan](./scan-channel-list)
 - **Delete …**: permanently deletes the stage template after confirmation
 
-Below, under **For all stages**, you find the [colors](./colors) and devices. They apply in every show, whatever the stage.
+Below, under **For all stages**, you find the [colors](./colors) and [fixtures](./fixtures). They apply in every show, whatever the stage.
 
 Create new stage templates with **New stage template** at the bottom right, or import them with **Import from CSV**.
 

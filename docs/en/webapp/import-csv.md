@@ -22,6 +22,8 @@ The import also reads **Colour 2**, **Quantity**, **Priority** and **Hint** (`1`
 
 Rows without a channel number are skipped.
 
+A fixture you entered by hand is kept during the import. If the **Fixture** column contains only "Dimmer", it does not overwrite an existing fixture. If the field is empty, the channel shows "Dimmer" in grey as a hint. If the stage template has fixed fixtures, the checkbox **Add fixed devices from template "…"** fills empty fixture fields. More under [Fixture on the channel](./channels#fixture-on-the-channel).
+
 ## Behaviour with existing channels
 
 The import **merges and updates selectively** instead of replacing the entire channel list:
