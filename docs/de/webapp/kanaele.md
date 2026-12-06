@@ -230,6 +230,7 @@ Ein Klick auf das Badge öffnet die Aufschlüsselung nach fehlender Angabe (kein
 Mit **Gruppen** in der Kopfleiste fasst du Kreise zu benannten Gruppen zusammen, z. B. „Rücklicht“ mit den Kreisen `137-148`. Optional trägst du die Gruppennummer am Pult ein.
 
 - Kreise gibst du als Bereich oder Liste ein (`137-148, 150`).
+- Schneller aus der Tabelle: Kreise anhaken, in der Auswahlleiste **Mehr** → **Gruppe aus Auswahl** wählen. Die neue Gruppe hat die Kreise schon eingetragen, du gibst nur noch den Namen ein.
 - Ein Kreis kann in mehreren Gruppen sein.
 - Die Liste zeigt eine Zeile pro Gruppe; zum Ändern auf die Zeile klicken. Ein Kreis in mehreren Gruppen steht in den Apps unter der kleinsten seiner Gruppen. Die anderen erscheinen als Chips hinter dem Kreis.
 - **Aus Pult importieren** (nur Desktop-App): holt die Gruppen per OSC aus Eos. Gruppen mit gleicher Pult-Nummer oder gleichem Namen werden aktualisiert, neue kommen dazu. Gespeichert wird erst mit „Speichern“.

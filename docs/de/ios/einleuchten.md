@@ -42,6 +42,8 @@ So leuchtest du mehrere Scheinwerfer gemeinsam ein:
 
 Die **Zahl** links in der Leiste zeigt, wie viele Kreise ausgewählt sind. Ein Tipp darauf zeigt nur noch die ausgewählten Kacheln, ein zweiter Tipp wieder alle. Der gefüllte Haken oben beendet die Auswahl.
 
+Der **Gruppen-Knopf** in der Leiste legt aus den ausgewählten Kreisen eine neue Kreisgruppe an. Die Kreise sind schon eingetragen, du gibst nur den Namen ein und speicherst.
+
 Sind zwei oder mehr Kreise an, erscheint der orange Licht-Knopf mit **Abhaken** und **Alle aus** auch in der Kachelansicht.
 
 ## Wo hängt der Kreis?

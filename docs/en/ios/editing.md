@@ -21,7 +21,7 @@ A tap does what it always did (for example checking something off). A **long pre
 
 ## Channel groups and archive
 
-- **Channel groups:** The **Channel groups** menu creates, edits and deletes groups. Saving works online only.
+- **Channel groups:** The **Channel groups** menu creates, edits and deletes groups. Saving works online only. You can also start one straight from the tile selection, see [Focus](/en/ios/focus#grid-view).
 - **Archive:** The menu of the shows list shows archived shows and brings them back with **Restore**.
 
 ## Dictation

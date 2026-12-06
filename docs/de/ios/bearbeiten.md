@@ -21,7 +21,7 @@ Ein Tipp macht, was er bisher tat (z. B. abhaken). **Lang drücken** öffnet ein
 
 ## Kreisgruppen und Archiv
 
-- **Kreisgruppen:** Menü **Kreisgruppen** legt Gruppen an, ändert und löscht sie. Gespeichert wird nur online.
+- **Kreisgruppen:** Menü **Kreisgruppen** legt Gruppen an, ändert und löscht sie. Gespeichert wird nur online. Aus der Kachelauswahl geht es auch direkt, siehe [Einleuchten](/de/ios/einleuchten#kachelansicht).
 - **Archiv:** Im Menü der Shows-Liste siehst du archivierte Shows und stellst sie mit **Wiederherstellen** zurück.
 
 ## Diktieren

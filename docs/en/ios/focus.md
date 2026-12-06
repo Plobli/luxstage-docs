@@ -42,6 +42,8 @@ This is how you focus several fixtures together:
 
 The **number** on the left of the bar shows how many channels are selected. Tap it to show only the selected tiles, tap again to show all. The filled check circle at the top ends the selection.
 
+The **group button** in the bar creates a new circuit group from the selected channels. The circuits are already filled in, you only enter a name and save.
+
 With two or more channels on, the orange light button with **Check** and **All off** also appears in the grid view.
 
 ## Where is the channel?
