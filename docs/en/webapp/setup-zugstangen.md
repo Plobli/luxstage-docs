@@ -12,7 +12,7 @@ The **"New Element"** dialog offers three types:
 
 ## Create an element
 
-1. Click **"New Element"** (bottom right)
+1. Click **"New Element"** (top right in the header)
 2. Choose a type: Batten, Truss, or Point hoist
 3. Fill in the fields: name, for Batten/Truss also length (m), optionally hide dimension marks
 4. Click **"Create"**
@@ -63,11 +63,11 @@ Elements can be reordered in the list via drag & drop.
 
 ## Edit / delete an element
 
-Using the icons on the right of each element row (visible on hover):
+Using the **⋯** menu on each element row (always visible, reachable by keyboard). **Delete all** is in the header menu and asks first:
 
-- **Pencil** – change name, length, and dimension display
-- **Copy** – duplicate the element (properties and free elements without a channel; channels are not copied)
-- **Trash** – delete the element after confirmation
+- **Edit** – change name, length, and dimension display
+- **Duplicate** – duplicate the element (properties and free elements without a channel; channels are not copied)
+- **Delete** – delete the element after confirmation
 
 ## Type the channel number right away
 

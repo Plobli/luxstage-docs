@@ -32,10 +32,12 @@ Je nach Auswahl durchläuft der Assistent bis zu sechs Schritte:
 1. **Vorlage** – bestehende Bühnen-Vorlage auswählen oder „Keine Vorlage"
 2. **Name & Datum** – Name, Datum, optional Spielzeit (z. B. „25/26")
 3. **Bereiche** – Gassentürme und/oder Zugstangen aktivieren; bei gewählter Vorlage zusätzlich deren Abschnitte einzeln auswählen und optional die Kreisliste der Vorlage übernehmen
-4. **Obermaschinerie** (nur wenn Vorlage + Bereich „Zugstangen" aktiv und die Vorlage welche enthält) – einzelne Elemente der Vorlage auswählen
-5. **Gassentürme** (nur wenn Vorlage + Bereich „Gassentürme" aktiv und die Vorlage welche enthält) – einzelne Türme der Vorlage auswählen
+4. **Obermaschinerie** (nur wenn Vorlage + Bereich „Zugstangen" aktiv und die Vorlage welche enthält) – einzelne Elemente der Vorlage auswählen; **Alle** und **Keine** wählen auf einmal
+5. **Gassentürme** (nur wenn Vorlage + Bereich „Gassentürme" aktiv und die Vorlage welche enthält) – einzelne Türme der Vorlage auswählen; **Alle** und **Keine** wählen auf einmal
 
 6. **Kreise** – die Startfrage „Wie kommen die Kreise herein?“ (siehe unten). Dieser Schritt entfällt, wenn du eine Vorlage mit Kreisen übernimmst.
+
+Der Assistent behält in jedem Schritt dieselbe Größe und setzt den Cursor ins erste Feld. Im Schritt **Kreise** ist **Selbst eintragen** vorgewählt.
 
 Zum Abschluss zeigt eine **Zusammenfassung** alle gewählten Werte; Klick auf **„Show erstellen"** legt die Show an.
 
@@ -49,10 +51,12 @@ Im Schritt **„Kreise“** wählst du, woher die Kreise deiner neuen Show komme
 
 1. **Vom Pult holen** – LuxStage liest die Kreise direkt aus dem Lichtpult. Das geht nur in der [Desktop-App](/de/webapp/desktop-app). In der Web-App im Browser ist der Weg grau, dort steht: „Dafür brauchst du die Desktop-App.“
 2. **Eos-Datei importieren** – du hast eine Datei (CSV) vom Pult. Klicke auf **„Datei wählen“** und such die Datei aus. Mehr dazu unter [Aus Eos importieren](/de/webapp/import-eos).
-3. **Selbst eintragen** – du trägst die Kreise von Hand ein. Die Kreisliste ist zuerst leer.
+3. **Selbst eintragen** – du trägst die Kreise von Hand ein. Die Kreisliste ist zuerst leer. **Enter** legt die nächste Zeile an, mit Kreisnummer und DMX-Adresse je plus eins. **Esc** oder **Enter** in einer leeren Zeile beendet das Eintragen.
 4. **Foto vom Vordruck lesen** – klein ganz unten und als **Beta** gekennzeichnet. Du wählst ein Foto deiner ausgefüllten Kreisliste. Mehr dazu unter [Kreisliste scannen](/de/webapp/scan-kreisliste).
 
 Du kannst Kreise später jederzeit noch holen oder ergänzen, über **„Importieren“** in der Show.
+
+Eine leere Show zeigt dieselben Wege direkt in der Kreisliste: Eos-Datei, Spielort-Vorlage, Foto vom Vordruck oder selbst eintragen.
 
 Nach **„Show erstellen“** läuft der gewählte Weg mit den bekannten Dialogen. Du siehst zuerst eine Vorschau und bestätigst sie. Danach kommt der Schritt **„Prüfen“**. Er zeigt, wie viele **Kreise** und wie viele **verschiedene Geräte** jetzt in deiner Show stehen.
 

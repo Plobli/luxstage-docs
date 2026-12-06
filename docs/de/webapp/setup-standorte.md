@@ -5,7 +5,7 @@
 ## Standort anlegen
 
 1. Im Setup-Plan den Unter-Tab **Standorte** öffnen
-2. **+ Standort** klicken
+2. **+ Standort** oben rechts in der Kopfzeile klicken. Dort stehen auch der Zähler und das Menü **⋯** mit **Alle löschen**.
 3. Name oben eintragen und **Art** als Chip wählen (z. B. Stativ, Kulisse). Eigene Arten entstehen beim Speichern und stehen danach allen Shows des Mandanten zur Verfügung.
 4. Optional **Ort** und **Notiz** ausfüllen
 5. Kreise ablegen oder eintippen: Es gibt nur eine Fläche für Kreise. Dort ziehst du Kreise aus der Seitenliste hinein oder tippst Nummern, Listen oder Bereiche ein, z. B. `17, 18` oder `1-3`. Das Eingabefeld steht immer direkt unter dem letzten Kreis.

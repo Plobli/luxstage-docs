@@ -12,7 +12,7 @@ Der Dialog **„Neues Element"** bietet drei Typen:
 
 ## Element anlegen
 
-1. Klick auf **„Neues Element"** (unten rechts)
+1. Klick auf **„Neues Element"** (oben rechts in der Kopfzeile)
 2. Typ wählen: Zugstange, Traverse oder Punktzug
 3. Felder ausfüllen: Name, bei Zugstange/Traverse zusätzlich Länge (m), optional Höhe und Bemaßung ausblenden
 4. Klick auf **„Anlegen"**
@@ -55,11 +55,11 @@ Elemente lassen sich per Drag & Drop in der Liste neu anordnen.
 
 ## Element bearbeiten / löschen
 
-Über die Symbole rechts an jeder Element-Zeile (bei Hover sichtbar):
+Über das Menü **⋯** an jeder Element-Zeile (immer sichtbar, auch per Tastatur erreichbar). **Alle löschen** liegt im Menü der Kopfzeile und fragt vorher nach.
 
-- **Stift** – Name, Länge und Bemaßungsanzeige ändern
-- **Kopieren-Symbol** – Element duplizieren (Eigenschaften und freie Elemente ohne Kreis; Kreise werden nicht mitkopiert)
-- **Papierkorb** – Element nach Bestätigung löschen
+- **Bearbeiten** – Name, Länge und Bemaßungsanzeige ändern
+- **Duplizieren** – Element duplizieren (Eigenschaften und freie Elemente ohne Kreis; Kreise werden nicht mitkopiert)
+- **Löschen** – Element nach Bestätigung löschen
 
 ## Kreisnummer sofort eintippen
 

@@ -173,7 +173,7 @@ Click a column header to sort (click again to change direction). "Sorted by: …
 
 ## Add a channel
 
-Below each position there is a **"+ Add channel"** button. Clicking it adds a new empty channel to that position.
+Below each position there is a **"+ Add channel"** button. Clicking it adds a new empty channel to that position. **Enter** in the new row saves it and adds the next one, with channel number and DMX address each plus one. An empty row ends entry.
 
 ## Delete or clear a channel
 

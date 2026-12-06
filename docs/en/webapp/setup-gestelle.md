@@ -14,7 +14,7 @@ Depending on the show's settings (see [Shows](./shows)), one, the other, or both
 
 ## Create a tower
 
-1. Click **"New Lighting Tower"** (bottom right)
+1. Click **"New Lighting Tower"** (top right in the header)
 2. Fill in the fields:
 
 | Field | Description |
@@ -29,7 +29,7 @@ Depending on the show's settings (see [Shows](./shows)), one, the other, or both
 Next to towers and overhead rigging, the **channel list rail** sits on the right, showing fixture, colour and note of each channel. It offers:
 
 - **Search** by channel number or fixture
-- **All / Unplaced** filter
+- **Free / Placed / All** filter with counts; the rail shows free channels first. If there is no match under Free but one under **All**, the rail offers "Show n matches under All"
 - **Eye button** "Only channels with note"
 - **Stage position filter** with counter
 - **Placement pill** per channel, e.g. "Tower 1 · S1, S3"
@@ -66,12 +66,16 @@ Using the grip icon (⠿) to the left of the slot number, the channel assignment
 
 Click **"Add slot"** below the rig's slot list.
 
+## Header and cards
+
+A header on top shows the count, the button to create, and a **⋯** menu. Cards fill the width. A slot needs one row; a note appears once there is one. While a slot waits for a channel, the hovered rail row reads "put in S3". The slot menu offers **Replace channel**, **Add/edit setup note**, and **Clear slot**.
+
 ## Edit / delete a tower
 
-Using the icons in the top right of each tower card:
+Using the **⋯** menu on each tower card. **Delete all** is in the header menu and asks first:
 
-- **Pencil** – change name, side, or number of slots. Reducing the slot count shows a warning listing the affected (possibly occupied) slots.
-- **Trash** – delete the tower after confirmation
+- **Edit** – change name, side, or number of slots. Reducing the slot count shows a warning listing the affected (possibly occupied) slots.
+- **Delete** – delete the tower after confirmation
 
 ## Note per slot
 

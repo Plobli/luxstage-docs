@@ -5,7 +5,7 @@
 ## Create a location
 
 1. Open the **Locations** sub-tab in the setup plan
-2. Click **+ Location**
+2. Click **+ Location** in the header at the top right. The count and the **⋯** menu with **Delete all** are there too.
 3. Enter the name at the top and choose a **type** as a chip (e.g. stand, set piece). Custom types are created on save and are then available to all shows of the tenant.
 4. Optionally fill in **place** and **note**
 5. Drop or type channels: there is a single area for channels. Drag channels into it from the side list or type numbers, lists or ranges, e.g. `17, 18` or `1-3`. The input field always sits right below the last channel.

@@ -12,9 +12,13 @@ Der In-App-Hilfetext nennt als Beispiel für Gassentürme auch „Traversen nebe
 
 Je nach Einstellung der Show (siehe [Shows](./shows)) ist der eine, der andere oder beide Bereiche als eigener Unter-Tab im Setup-Bereich sichtbar: Gassentürme als „Gassentürme", Zugstangen als **„Obermaschinerie"**.
 
+## Kopfzeile und Karten
+
+Oben steht eine Kopfzeile mit Zähler, dem Knopf zum Anlegen und einem Menü **⋯**. **Alle löschen** liegt in diesem Menü und fragt vorher nach. Die Karten füllen die Breite. Alles zu einer Karte liegt in ihrem Menü **⋯**: Bearbeiten, Duplizieren, Als Vorlage speichern, Löschen.
+
 ## Gestell anlegen
 
-1. Klick auf **„Neuer Gassenturm"** (unten rechts)
+1. Klick auf **„Neuer Gassenturm"** (oben rechts in der Kopfzeile)
 2. Felder ausfüllen:
 
 | Feld | Beschreibung |
@@ -29,7 +33,7 @@ Je nach Einstellung der Show (siehe [Shows](./shows)) ist der eine, der andere o
 Neben Gassentürmen und Obermaschinerie steht rechts die **Kreisliste als Leiste** mit Gerät, Gel und Notiz jedes Kreises. Sie bietet:
 
 - **Suche** nach Kreisnummer oder Gerät
-- **Alle / Nicht platziert** als Filter
+- **Frei / Platziert / Alle** als Filter mit Zahlen; zuerst zeigt die Leiste die freien Kreise. Gibt es dort keinen Treffer, aber unter **Alle**, bietet die Leiste „n Treffer unter Alle anzeigen“
 - **Auge-Knopf** „Nur Kreise mit Notiz"
 - **Filter nach Bühnenposition** mit Zähler
 - **Platz-Pille** je Kreis, z. B. „Gassenturm 1 · S1, S3"
@@ -53,6 +57,8 @@ Beim Überschreiben eines belegten Slots fragt die Leiste nicht nach; **Rückgä
 3. Kreis anklicken → wird dem Slot zugewiesen
 
 Ist der nächste Slot noch leer, öffnet sich automatisch dessen Auswahl-Dialog. Ist ein Slot bereits belegt, erscheint vor dem Überschreiben eine Bestätigung.
+
+Ein Slot braucht eine Zeile. Eine Notiz erscheint, sobald es eine gibt. Wartet ein Slot auf einen Kreis, steht an der überfahrenen Leistenzeile „in S3 setzen“. Das Menü des Slots bietet **Kreis ersetzen**, **Aufbaunotiz hinzufügen/bearbeiten** und **Slot leeren**.
 
 ## Slot leeren
 

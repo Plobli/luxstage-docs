@@ -25,10 +25,12 @@ Clicking **"New Show"** (button in the bottom right) starts a multi-step wizard.
 1. **Template** – select an existing stage template, or "No template"
 2. **Name & date** – name, date, optional season (e.g. "25/26")
 3. **Areas** – enable lighting towers and/or battens; with a template selected, also pick its sections individually and optionally import the template's channel list
-4. **Lighting towers** (only if a template is selected, the "lighting towers" area is enabled, and the template has any) – pick individual towers from the template
-5. **Fly system** (only if a template is selected, the "battens" area is enabled, and the template has any) – pick individual elements from the template
+4. **Lighting towers** (only if a template is selected, the "lighting towers" area is enabled, and the template has any) – pick individual towers from the template; **All** and **None** select everything at once
+5. **Fly system** (only if a template is selected, the "battens" area is enabled, and the template has any) – pick individual elements from the template; **All** and **None** select everything at once
 
 6. **Channels** – the start question "How do the channels get in?" (see below). This step is skipped if you take over a template with channels.
+
+The wizard keeps the same size in every step and puts the cursor in the first field. In the **Channels** step, **Enter them myself** is preselected.
 
 Finally, a **summary** shows all selected values; clicking **"Create Show"** creates the show.
 
@@ -42,10 +44,12 @@ In the **"Channels"** step you choose where the channels of your new show come f
 
 1. **Fetch from console** – LuxStage reads the channels straight from the lighting console. This only works in the [desktop app](/en/webapp/desktop-app). In the web app in the browser this option is greyed out and says: "This needs the desktop app."
 2. **Import Eos file** – you have a file (CSV) from the console. Click **"Choose file"** and pick the file. More under [Import from EOS](/en/webapp/import-eos).
-3. **Enter them myself** – you type the channels in by hand. The channel list starts empty.
+3. **Enter them myself** – you type the channels in by hand. The channel list starts empty. **Enter** adds the next row, with channel number and DMX address each plus one. **Esc**, or **Enter** in an empty row, ends entry.
 4. **Read a photo of the form** – small, at the very bottom and marked **Beta**. You choose a photo of your filled-in channel list. More under [Scan channel list](/en/webapp/scan-channel-list).
 
 You can always fetch or add channels later with **"Import"** inside the show.
+
+An empty show offers the same ways right in the channel list: Eos file, venue template, photo of the form, or enter them yourself.
 
 After **"Create Show"**, the chosen way runs with the familiar dialogs. You first see a preview and confirm it. Then comes the **"Check"** step. It shows how many **channels** and how many **different devices** are now in your show.
 

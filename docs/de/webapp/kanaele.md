@@ -173,7 +173,7 @@ Ein Klick auf eine Spaltenüberschrift sortiert die Tabelle (erneut klicken: Ric
 
 ## Kreis hinzufügen
 
-Unterhalb jeder Bühnenposition befindet sich der Button **„+ Kreis hinzufügen"**. Ein Klick fügt einen neuen leeren Kreis zur jeweiligen Bühnenposition hinzu.
+Unterhalb jeder Bühnenposition befindet sich der Button **„+ Kreis hinzufügen"**. Ein Klick fügt einen neuen leeren Kreis zur jeweiligen Bühnenposition hinzu. **Enter** in der neuen Zeile speichert sie und legt die nächste an, mit Kreisnummer und DMX-Adresse je plus eins. Eine leere Zeile beendet das Eintragen.
 
 ## Kreis löschen oder leeren
 
