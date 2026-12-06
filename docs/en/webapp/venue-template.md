@@ -109,7 +109,7 @@ The template's **Groups** tab lists all circuit groups (e.g. "Backlight" = 137-1
 
 Template changes can be applied to the channel list from within the show:
 
-1. In the show, open the import (dialog **"Choose import source"**) and select **"Compare with stage template"**. The option only appears if the show is assigned to a stage template.
+1. In the show, open the import (dialog **"Choose import source"**) and select **"Compare with stage template"**. The option appears for every show. If the show has a stage template, it is compared with that one. Otherwise you pick a template of your team there. The show stays unassigned.
 2. The comparison shows what changes: **Devices changed**, **Addresses changed**, **Quantity changed** and **New channels (only in template)**.
 3. The selection starts empty. Tick the changes you want and click **"Apply"**.
 

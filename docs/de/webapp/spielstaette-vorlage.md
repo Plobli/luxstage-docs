@@ -100,7 +100,7 @@ Der Tab **Gruppen** der Vorlage zeigt alle Kreisgruppen (z. B. „Rücklicht“ 
 
 Änderungen an der Vorlage lassen sich aus der Show heraus in die Kreisliste übernehmen:
 
-1. In der Show den Import öffnen (Dialog **„Import-Quelle wählen"**) und **„Mit Bühnen-Vorlage abgleichen"** wählen. Die Option erscheint nur, wenn die Show einer Bühnen-Vorlage zugeordnet ist.
+1. In der Show den Import öffnen (Dialog **„Import-Quelle wählen"**) und **„Mit Bühnen-Vorlage abgleichen"** wählen. Die Option erscheint bei jeder Show. Hat die Show eine Bühnen-Vorlage, wird mit ihr abgeglichen. Sonst wählst du dort eine Vorlage deines Teams. Die Show bleibt dabei ohne Zuordnung.
 2. Der Vergleich zeigt, was sich ändert: **Geräte geändert**, **Adressen geändert**, **Anzahl geändert** und **Neue Kreise (nur in Vorlage)**.
 3. Die Auswahl startet leer. Gewünschte Änderungen anhaken und auf **„Übernehmen"** klicken.
 
