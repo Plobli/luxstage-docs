@@ -171,7 +171,7 @@ Die Spalte **Prio** legt die Reihenfolge beim Einleuchten fest — niedrigere Za
 
 Ein Klick auf eine Spaltenüberschrift sortiert die Tabelle (erneut klicken: Richtung wechseln). Über der Tabelle zeigt „Sortiert nach: …" die aktive Sortierung, **Zurücksetzen** stellt die Ausgangsreihenfolge wieder her. Die Option **„Kreise ohne Notiz ausblenden"** blendet alle Kreise ohne Notiz aus.
 
-Der Notizfilter über der Liste zeigt wahlweise **Mit Notiz** (grün), **Notiz fehlt** (gelb), **Spielen mit** (grün und gelb, also alle Kreise, die in der Show vorkommen) oder **Alle**. Die Zahl neben jeder Option nennt die Anzahl der Kreise.
+Der Notizfilter über der Liste zeigt wahlweise **Mit Notiz** (grün), **Notiz fehlt** (gelb), **In Cues** (grün und gelb, also alle Kreise, die in Cues vorkommen oder einen Ort haben) oder **Alle**. Die Zahl neben jeder Option nennt die Anzahl der Kreise.
 
 ## Kreis hinzufügen
 
@@ -188,10 +188,10 @@ Den Kreis anklicken (aktivieren), dann auf das **×**-Symbol rechts in der Zeile
 
 **Aufräumen** über der Kreisliste entfernt mehrere Kreise in einem Schritt:
 
-- **Spielen nicht mit** – alle weißen Kreise, also Kreise ohne Notiz, die im Pult-Import nicht aktiv sind und keinen Einbauort haben
+- **In keiner Cue** – alle weißen Kreise, also Kreise ohne Notiz, die im Pult-Import nicht aktiv sind und keinen Einbauort haben
 - **Alle ohne Notiz** – weiße und gelbe Kreise; sinnvoll, wenn alle Notizen eingetragen sind
 
-Kreise mit Notiz bleiben immer erhalten. Kreise mit Einbauort (Gassenturm, Zugstange, Standort) lassen sich ausnehmen. Rückgängig holt entfernte Kreise zurück. Nicht mehr mitspielende Kreise lassen sich auch direkt beim erneuten [Eos-Import](./import-eos#merge-dialog) entfernen.
+Kreise mit Notiz bleiben immer erhalten. Kreise mit Einbauort (Gassenturm, Zugstange, Standort) lassen sich ausnehmen. Rückgängig holt entfernte Kreise zurück. Kreise, die in keiner Cue mehr vorkommen, lassen sich auch direkt beim erneuten [Eos-Import](./import-eos#merge-dialog) entfernen.
 
 ## Kreis einem Einbauort zuweisen
 
