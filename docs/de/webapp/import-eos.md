@@ -59,14 +59,20 @@ Nur in der [Desktop-App](/de/webapp/desktop-app): Statt einer CSV-Datei holst du
 |-------|---------|
 | **Nur Neues** | Legt nur Kreise an, die in der Liste noch fehlen. |
 | **Zusammenführen** | Legt neue Kreise an, aktualisiert Adresse und Gerät. Gel, Position, Notizen und Fotos bleiben. |
-| **Pult spiegeln** | Wie Zusammenführen, entfernt aber Kreise, die im Pult nicht gepatcht sind. Dafür musst du die Anzahl der zu entfernenden Kreise ausdrücklich bestätigen. |
+| **Pult spiegeln** | Legt neue Kreise an und entfernt Kreise, die im Pult nicht gepatcht sind. Bestehende Kreise bleiben unverändert, auch Adresse, Gerät und Notiz. Die Anzahl der zu entfernenden Kreise muss ausdrücklich bestätigt werden. |
 
 ::: tip Rückgängig möglich
 Der Abgleich läuft wie jede andere Änderung. Du findest ihn im Verlauf und kannst ihn mit Widerrufen zurücknehmen.
 :::
 
 ::: info Nur der Patch
-Vom Pult kommen Kreise, Adressen und Geräte. Die Werte der Stimmungen liefert das Pult nicht. Dafür bleibt der CSV-Import (oben).
+Vom Pult kommen Kreise, Adressen und Geräte. Welche Kreise in Cues und Submastern Pegel haben, liefert das Pult über das Netzwerk nicht. Dafür bleibt der CSV-Import (oben).
 :::
 
 Meldet LuxStage, das Pult habe nicht alle Kreise geliefert, ruf erneut ab.
+
+## Mitspielen abgleichen
+
+Gelb heißt: Der Kreis spielt mit, hat aber noch keine Notiz. Ob ein Kreis mitspielt, liest LuxStage aus dem Eos-Show-Export (CSV): Jeder Kreis mit Intensität über 0 in einer Stimmung oder einem Submaster zählt. Gepatcht sind meist deutlich mehr Kreise, als tatsächlich mitspielen.
+
+**Importieren → Mitspielen abgleichen (Eos-CSV)** gleicht nur diesen Status ab: Kreise, die nicht mehr mitspielen, werden weiß, Kreise, die neu mitspielen, werden gelb. Der Abgleich legt keine Kreise an, ändert keine Adressen, Geräte oder Notizen und entfernt nichts. In der Desktop-App führt auch der Dialog „Vom Pult holen“ zu diesem Abgleich.

@@ -59,7 +59,7 @@ Desktop app only ([Desktop app](/en/webapp/desktop-app)): instead of a CSV file,
 |------|--------|
 | **New only** | Only adds channels missing from the list. |
 | **Merge** | Adds new channels, updates address and device. Gel, position, notes and photos stay. |
-| **Mirror console** | Like merge, but removes channels that are not patched on the console. You must explicitly confirm the number of channels to be removed. |
+| **Mirror console** | Adds new channels and removes channels that are not patched on the console. Existing channels stay unchanged, including address, fixture and note. The number of channels to be removed must be confirmed explicitly. |
 
 ::: tip Undo available
 The sync works like any other change. It appears in the history and can be undone.
@@ -70,3 +70,9 @@ The console delivers channels, addresses and devices. It does not send cue level
 :::
 
 If LuxStage reports that the console did not return all channels, fetch again.
+
+## Sync in-use status
+
+Yellow means: the channel is in use but has no note yet. LuxStage reads whether a channel is in use from the Eos show export (CSV): every channel with an intensity above 0 in a cue or submaster counts. Usually many more channels are patched than are actually in use.
+
+**Import → Sync in-use status (Eos CSV)** only updates this status: channels no longer in use turn white, channels newly in use turn yellow. It adds no channels, changes no addresses, fixtures or notes, and removes nothing. In the desktop app, the "Fetch from console" dialog also leads to this sync.
