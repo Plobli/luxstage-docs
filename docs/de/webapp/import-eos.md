@@ -20,7 +20,7 @@ Der EOS-Export muss wie folgt konfiguriert werden:
 Der Merge-Dialog zeigt bis zu fünf Gruppen:
 
 - **Neu aktiv** — Kreise, die im Pult neu bespielt werden. Jede Kreisnummer ist anklickbar: ein Klick schließt den Kreis vom Import aus (er wird rot und durchgestrichen dargestellt). Ausgeschlossene Kreise bleiben **dauerhaft** ausgeschlossen — auch bei künftigen Importen —, bis sie wieder angeklickt werden. „Alle übernehmen" / „Keine übernehmen" wählen alle Kreise auf einmal.
-- **Nicht aktiv in der importierten Show** — vormals aktive Kreise, die im aktuellen Export fehlen
+- **Nicht aktiv in der importierten Show** — vormals aktive Kreise, die im aktuellen Export fehlen, zum Beispiel nach dem Aufräumen eines Submasters oder dem Löschen aus den Cues. Durchgestrichene Kreise werden aus dem Einleuchtplan entfernt, ein Klick auf einen Kreis behält ihn. Kreise mit Einbauort (Gassenturm, Zugstange, Standort) bleiben standardmäßig erhalten und tragen ein Orts-Symbol. „Alle entfernen“ / „Alle behalten“ gelten für die ganze Gruppe.
 - **Unverändert** — bereits beschriftete Kreise, die der Import **nicht** überschreibt
 - **Adresse weicht ab** — nur sichtbar, wenn ein Kreis bereits eine DMX-Adresse hat, die vom Export abweicht. Ein Pfeil-Symbol pro Kreis legt fest, ob die alte oder die neue Adresse übernommen wird; „Alle übernehmen" / „Keine übernehmen" gelten für alle abweichenden Adressen auf einmal.
 - **Gerät weicht ab** — funktioniert wie „Adresse weicht ab", nur für die Gerätebezeichnung
@@ -28,7 +28,7 @@ Der Merge-Dialog zeigt bis zu fünf Gruppen:
 Meldet das Pult für einen Kreis nur den Pult-Typ „Dimmer“, überschreibt das nie ein Gerät, das du eingetragen hast. Ist das Feld leer, steht „Dimmer“ grau als Hinweis. Hat die Bühnen-Vorlage feste Geräte, ergänzt der Haken **Feste Geräte aus Vorlage „…“ ergänzen** leere Geräte-Felder. Mehr dazu unter [Gerät am Kreis](./kanaele#geraet-am-kreis).
 
 ::: tip Bestehende Notizen bleiben erhalten
-Der Import löscht nichts: Geräte, Farben und Notizen bleiben in allen Kreisen erhalten. Fehlende Kreise werden neu angelegt, nicht mehr aktive nur als inaktiv markiert. Das gilt auch beim wiederholten Import (Re-Import) derselben Show.
+Geräte, Farben und Notizen bleiben in allen Kreisen erhalten. Fehlende Kreise werden neu angelegt. Nicht mehr aktive Kreise entfernt der Import nur, wenn sie in der Gruppe „Nicht aktiv in der importierten Show“ durchgestrichen sind; alle anderen bleiben als inaktiv (weiß) markiert. Das gilt auch beim wiederholten Import (Re-Import) derselben Show. Entfernte Kreise lassen sich mit Rückgängig zurückholen.
 :::
 
 ::: tip Leere Felder werden automatisch übernommen

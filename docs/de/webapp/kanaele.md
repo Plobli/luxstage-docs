@@ -171,6 +171,8 @@ Die Spalte **Prio** legt die Reihenfolge beim Einleuchten fest — niedrigere Za
 
 Ein Klick auf eine Spaltenüberschrift sortiert die Tabelle (erneut klicken: Richtung wechseln). Über der Tabelle zeigt „Sortiert nach: …" die aktive Sortierung, **Zurücksetzen** stellt die Ausgangsreihenfolge wieder her. Die Option **„Kreise ohne Notiz ausblenden"** blendet alle Kreise ohne Notiz aus.
 
+Der Notizfilter über der Liste zeigt wahlweise **Mit Notiz** (grün), **Notiz fehlt** (gelb), **Spielen mit** (grün und gelb, also alle Kreise, die in der Show vorkommen) oder **Alle**. Die Zahl neben jeder Option nennt die Anzahl der Kreise.
+
 ## Kreis hinzufügen
 
 Unterhalb jeder Bühnenposition befindet sich der Button **„+ Kreis hinzufügen"**. Ein Klick fügt einen neuen leeren Kreis zur jeweiligen Bühnenposition hinzu. **Enter** in der neuen Zeile speichert sie und legt die nächste an, mit Kreisnummer und DMX-Adresse je plus eins. Eine leere Zeile beendet das Eintragen.
@@ -181,6 +183,15 @@ Den Kreis anklicken (aktivieren), dann auf das **×**-Symbol rechts in der Zeile
 
 - **Kreis leeren** – entfernt nur Notiz und Gel, die Zeile bleibt bestehen
 - **Zeile löschen** – entfernt den Kreis vollständig
+
+## Kreise aufräumen
+
+**Aufräumen** über der Kreisliste entfernt mehrere Kreise in einem Schritt:
+
+- **Spielen nicht mit** – alle weißen Kreise, also Kreise ohne Notiz, die im Pult-Import nicht aktiv sind und keinen Einbauort haben
+- **Alle ohne Notiz** – weiße und gelbe Kreise; sinnvoll, wenn alle Notizen eingetragen sind
+
+Kreise mit Notiz bleiben immer erhalten. Kreise mit Einbauort (Gassenturm, Zugstange, Standort) lassen sich ausnehmen. Rückgängig holt entfernte Kreise zurück. Nicht mehr mitspielende Kreise lassen sich auch direkt beim erneuten [Eos-Import](./import-eos#merge-dialog) entfernen.
 
 ## Kreis einem Einbauort zuweisen
 

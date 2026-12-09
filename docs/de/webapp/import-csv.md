@@ -30,6 +30,7 @@ Der Import **ergänzt und überschreibt gezielt**, statt die komplette Kreislist
 
 - Gibt es bereits einen Kreis mit derselben Kreisnummer, werden nur die **nicht-leeren** Felder aus der CSV übernommen — leere Zellen lassen bestehende Werte unverändert.
 - Kreise, die in der CSV neu sind, werden zusätzlich angelegt.
+- Stehen Kreise des Einleuchtplans nicht in der Datei, fragt der Import nach: im Einleuchtplan behalten (Standard) oder entfernen. Kreise mit Einbauort lassen sich beim Entfernen ausnehmen.
 - Nach dem Import wird die Liste numerisch nach Kreisnummer sortiert.
 
 ::: tip Alternative: Kreisliste scannen

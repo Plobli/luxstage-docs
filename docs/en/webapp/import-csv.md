@@ -30,6 +30,7 @@ The import **merges and updates selectively** instead of replacing the entire ch
 
 - If a channel with the same number already exists, only the **non-empty** fields from the CSV are applied — empty cells leave existing values unchanged.
 - Channels new to the CSV are added.
+- If channels of the lighting plan are missing from the file, the import asks: keep them (default) or remove them from the lighting plan. Channels with a mounting location can be excluded from removal.
 - After import, the list is sorted numerically by channel number.
 
 ::: tip Alternative: scan a channel list

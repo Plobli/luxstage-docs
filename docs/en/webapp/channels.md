@@ -171,6 +171,8 @@ The **Prio** column sets the focusing order — lower number first. It appears a
 
 Click a column header to sort (click again to change direction). "Sorted by: …" above the table shows the active sort; **Reset** restores the original order. **"Hide channels without notes"** hides all channels without a note.
 
+The note filter above the list shows **With note** (green), **Note missing** (yellow), **In use** (green and yellow, i.e. all channels used in the show) or **All**. The number next to each option is the channel count.
+
 ## Add a channel
 
 Below each position there is a **"+ Add channel"** button. Clicking it adds a new empty channel to that position. **Enter** in the new row saves it and adds the next one, with channel number and DMX address each plus one. An empty row ends entry.
@@ -181,6 +183,16 @@ Click the channel (to activate it), then click the **×** icon on the right of t
 
 - **Clear channel** – removes only the note and colour, the row remains
 - **Delete row** – removes the channel entirely
+
+
+## Clean up channels
+
+**Clean up** above the channel list removes several channels in one step:
+
+- **Not in use** – all white channels, i.e. channels without a note that are not active in the console import and have no mounting location
+- **All without a note** – white and yellow channels; useful once all notes are entered
+
+Channels with a note always stay. Channels with a mounting location (tower, batten, position) can be excluded. Undo restores removed channels. No-longer-active channels can also be removed directly when re-importing from [Eos](./import-eos#merge-dialog).
 
 ## Assign a channel to an installation spot
 

@@ -20,7 +20,7 @@ The EOS export must be configured as follows:
 The merge dialog shows up to five groups:
 
 - **Newly active** — channels newly used in the console. Each channel number is clickable: clicking excludes the channel from the import (it's shown red and struck through). Excluded channels stay excluded **permanently** — including on future imports — until clicked again. "Apply all" / "Apply none" select all channels at once.
-- **No longer active** — previously active channels missing from the current export
+- **No longer active** — previously active channels missing from the current export, for example after cleaning up a submaster or deleting them from cues. Struck-through channels are removed from the lighting plan, clicking a channel keeps it. Channels with a mounting location (tower, batten, position) stay by default and carry a location icon. "Remove all" / "Keep all" apply to the whole group.
 - **Untouched – has description** — channels already labelled, which the import does **not** overwrite
 - **Address differs** — only shown when a channel already has a DMX address that differs from the export. An arrow icon per channel decides whether the old or new address is applied; "Apply all" / "Apply none" affect all differing addresses at once.
 - **Device differs** — works like "Address differs", but for the fixture name
@@ -28,7 +28,7 @@ The merge dialog shows up to five groups:
 If the console reports only the console type "Dimmer" for a channel, this never overwrites a fixture you entered. If the field is empty, "Dimmer" appears in grey as a hint. If the stage template has fixed fixtures, the checkbox **Add fixed devices from template "…"** fills empty fixture fields. More under [Fixture on the channel](./channels#fixture-on-the-channel).
 
 ::: tip Existing notes are preserved
-The import deletes nothing: fixtures, colours, and notes remain in all channels. Missing channels are created, no-longer-active ones are only marked inactive. This also applies when re-importing the same show.
+Fixtures, colours, and notes remain in all channels. Missing channels are created. No-longer-active channels are only removed if they are struck through in the "No longer active" group; all others stay marked inactive (white). This also applies when re-importing the same show. Removed channels can be restored with Undo.
 :::
 
 ::: tip Empty fields are applied automatically
