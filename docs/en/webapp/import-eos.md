@@ -1,78 +1,49 @@
 # Import from EOS
 
-Imports channel data directly from an **ETC EOS** lighting console. All channels that have cues stored in the console are highlighted in yellow in the channel table. If present in the export file, the import also applies the DMX address and fixture name, and automatically detects moving lights.
+The console import compares the show export of an **ETC Eos** console with the channel list and shows only what changed: new channels, different addresses or fixtures, and channels that are newly used or no longer used in the performance. Only checked items are applied.
 
-The EOS export must be configured as follows:
+## Get the console data: directly from the console or from the export file
+
+**Directly from the console** works only in the [desktop app](/en/webapp/desktop-app). In Eos, "OSC TCP" must be enabled under Setup › System › Show Control › OSC (port 3037), and computer and console must be on the same network. After entering the console address (e.g. `192.168.1.20`), **"Read from console"** fetches the complete show export within a few seconds. If the console does not support this request, LuxStage reads only the patch. Yellow and white numbers then stay as they are.
+
+**From the export file** also works in the web app in the browser. The EOS export needs these settings:
 
 - Setup → Export → CSV → choose save location
 - In the export dialog: activate "Cues", "Values", "Targets", "Channels" and "Fixtures"
 
 ![EOS export dialog](/img/webapp/import-eos/eos-export-dialog.png)
 
-- In LuxStage, click **"Import"** — a selection dialog explains the difference between "Import from Eos" and "Import CSV" and opens the file dialog after you choose
-- Select the exported CSV file
-- Review the import in the merge dialog
+## Check which show is loaded on the console
 
-![Merge preview](/img/webapp/import-eos/merge-vorschau.png)
+Above the changes, the name of the show loaded on the console and the name of the show in LuxStage appear side by side. For an export file, the file name is shown. A wrongly loaded show is noticed before anything is applied.
 
-## Merge dialog
+## Check the changes
 
-The merge dialog shows up to five groups:
+Each group can be expanded, and single channels can be checked or unchecked. Nothing is checked at the start, so an accidental "Apply" changes nothing.
 
-- **Newly active** — channels newly used in the console. Each channel number is clickable: clicking excludes the channel from the import (it's shown red and struck through). Excluded channels stay excluded **permanently** — including on future imports — until clicked again. "Apply all" / "Apply none" select all channels at once.
-- **No longer active** — previously active channels missing from the current export, for example after cleaning up a submaster or deleting them from cues. Struck-through channels are removed from the lighting plan, clicking a channel keeps it. Channels with a mounting location (tower, batten, position) stay by default and carry a location icon. "Remove all" / "Keep all" apply to the whole group.
-- **Untouched – has description** — channels already labelled, which the import does **not** overwrite
-- **Address differs** — only shown when a channel already has a DMX address that differs from the export. An arrow icon per channel decides whether the old or new address is applied; "Apply all" / "Apply none" affect all differing addresses at once.
-- **Device differs** — works like "Address differs", but for the fixture name
+| Group | Effect |
+|-------|--------|
+| **Newly patched channels** | Creates the channels with address and fixture from the patch. |
+| **Channels with a different address** | Applies the address from the patch. |
+| **Channels with a different fixture** | Grouped by old and new fixture, with the affected channel ranges. For many identical swaps, one checkbox per pair is enough. |
+| **New channels found in the performance** | The number turns yellow. |
+| **Channels no longer used in the performance** | The channels are still patched, the number turns white. They stay in the list. |
+| **Channels no longer patched** | Checked channels are removed. Channels with a note always stay in the list. |
+| **Patch notes** | Replaces the note with columns from the patch, for example Label or Text 1–10. The columns are chosen when expanding the group and saved with the show. The gel column can fill empty color fields. |
+| **Fixed fixtures from the template** | Appears only if the stage template has fixed fixtures. Fills empty fixture fields. |
 
-If the console reports only the console type "Dimmer" for a channel, this never overwrites a fixture you entered. If the field is empty, "Dimmer" appears in grey as a hint. If the stage template has fixed fixtures, the checkbox **Add fixed devices from template "…"** fills empty fixture fields. More under [Fixture on the channel](./channels#fixture-on-the-channel).
+For an empty show, the dialog splits the channels into **"Used in the performance"** and **"Only patched, not used in the performance"**. Usually far more channels are patched than are used in the performance.
 
-::: tip Existing notes are preserved
-Fixtures, colours, and notes remain in all channels. Missing channels are created. No-longer-active channels are only removed if they are struck through in the "No longer active" group; all others stay marked inactive (white). This also applies when re-importing the same show. Removed channels can be restored with Undo.
-:::
+If the console reports only the console type "Dimmer" for a channel, it never overwrites a fixture that was entered. More under [Fixture on the channel](./channels#fixture-on-the-channel).
 
-::: tip Empty fields are applied automatically
-If a channel has no DMX address or fixture yet, the import applies the value from the export automatically — no confirmation needed. Only **existing, differing** values require a decision in the merge dialog.
-:::
+## What "used in the performance" means
 
-If there are no changes compared to the current state, "No changes." appears — the import can still be confirmed.
+A channel counts as used if it has a stored value above 0 in a cue or a submaster. Presets and palettes only count if a cue or submaster refers to them. Yellow means: the channel is used but has no note yet.
 
-- Start the import by clicking "Import"
+## Restore the previous state
 
-## Moving lights
+Before every import, LuxStage saves a version in the [history](./version-history), labelled "before console import". After applying, a notice with **"Undo"** appears, and undo also reverts the import.
 
-Fixtures with pan/tilt capability (per the export) are treated as moving lights. Newly created or newly active channels without a note automatically receive the note "Moving Light" and turn green instead of yellow — moving lights usually cover many different positions per show, so a fixed position note doesn't make sense for them.
+## Mark moving lights automatically
 
-All remaining yellow-highlighted channels can now be labelled with notes, colour codes, etc. in the channel table.
-
-## Fetch directly from the console
-
-Desktop app only ([Desktop app](/en/webapp/desktop-app)): instead of a CSV file, you fetch the patch straight from the console. When you create a new show, this is the first choice in the question ["How do the channels get in?"](/en/webapp/shows#how-do-the-channels-get-in). It is not available in the web app in the browser — you need the desktop app for it.
-
-1. In Eos: Setup › System › Show Control › OSC, enable "OSC TCP" (port 3037). Computer and console must be on the same network.
-2. In LuxStage, click **"Import"** and choose **"Fetch from console"**.
-3. Enter the console address (e.g. `192.168.1.20`) and click **"Fetch"**.
-4. Choose a mode. The preview shows what will change.
-5. Confirm with **"Apply"**.
-
-| Mode | Effect |
-|------|--------|
-| **New only** | Only adds channels missing from the list. |
-| **Merge** | Adds new channels, updates address and device. Gel, position, notes and photos stay. |
-| **Mirror console** | Adds new channels and removes channels that are not patched on the console. Existing channels stay unchanged, including address, fixture and note. The number of channels to be removed must be confirmed explicitly. |
-
-::: tip Undo available
-The sync works like any other change. It appears in the history and can be undone.
-:::
-
-::: info Patch only
-The sync takes over channels, addresses and devices. Which channels have a stored value in cues and submasters is part of the show export. The "In the performance (cues and submasters)" section in the same dialog fetches it directly from the console (see below).
-:::
-
-If LuxStage reports that the console did not return all channels, fetch again.
-
-## Sync performance
-
-Yellow means: the channel is used in the performance but has no note yet. LuxStage reads whether a channel is used from the Eos show export (CSV): every channel with a stored value above 0 in a cue or submaster counts. Usually many more channels are patched than are used in the performance.
-
-**Import → Sync performance (Eos CSV)** only updates this status: channels no longer used turn white, newly used ones turn yellow. It adds no channels, changes no addresses, fixtures or notes, and removes nothing. In the desktop app this works without a file: in the **"Fetch from console"** dialog, the **"In the performance (cues and submasters)"** section fetches the show export directly from the console. **"Sync performance"** only sets yellow and white, **"Re-import with preview"** opens the merge dialog as with the CSV import, including removing channels no longer used.
+Fixtures with pan/tilt count as moving lights according to the export. Newly created channels that are used in the performance and have no note get the note "Moving Light" and appear green instead of yellow. Moving lights usually light many positions per show, so a fixed position note makes little sense for them.

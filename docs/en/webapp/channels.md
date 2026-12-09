@@ -192,7 +192,7 @@ Click the channel (to activate it), then click the **×** icon on the right of t
 - **Not in the performance** – all white channels, i.e. channels without a note that are not active in the console import and have no mounting location
 - **All without a note** – white and yellow channels; useful once all notes are entered
 
-Channels with a note always stay. Channels with a mounting location (tower, batten, position) can be excluded. Undo restores removed channels. No-longer-active channels can also be removed directly when re-importing from [Eos](./import-eos#merge-dialog).
+Channels with a note always stay. Channels with a mounting location (tower, batten, position) can be excluded. Undo restores removed channels. Channels no longer patched on the console can also be removed directly when re-importing from [Eos](./import-eos#check-the-changes).
 
 ## Assign a channel to an installation spot
 

@@ -1,78 +1,49 @@
 # Aus Eos importieren
 
-Importiert Kreisdaten direkt von einem **ETC EOS**-Lichtpult. Dabei werden alle Kreise, welche im Pult in Stimmungen gespeichert sind, in der Kreistabelle gelb markiert. Zusätzlich übernimmt der Import — sofern in der Exportdatei vorhanden — DMX-Adresse und Gerätebezeichnung, und erkennt automatisch Moving Lights.
+Der Import vom Lichtpult vergleicht den Show-Export eines **ETC-Eos**-Pults mit der Kreisliste und zeigt nur, was sich geändert hat: neue Kreise, andere Adressen oder Geräte und Kreise, die in der Vorstellung neu oder nicht mehr verwendet werden. Übernommen wird nur, was angehakt ist.
 
-Der EOS-Export muss wie folgt konfiguriert werden:
+## Pultstand holen: direkt vom Pult oder aus der Export-Datei
+
+**Direkt vom Pult** geht nur in der [Desktop-App](/de/webapp/desktop-app). Dazu muss in Eos unter Setup › System › Show Control › OSC „OSC TCP“ aktiv sein (Port 3037), Rechner und Pult hängen im selben Netz. Nach Eingabe der Pult-Adresse (z. B. `192.168.1.20`) holt **„Vom Pult lesen“** den kompletten Show-Export in wenigen Sekunden. Kennt das Pult diesen Abruf nicht, liest LuxStage nur den Patch. Gelbe und weiße Nummern bleiben dann unverändert.
+
+**Aus der Export-Datei** geht auch in der Web-App im Browser. Der Eos-Export braucht dafür diese Einstellungen:
 
 - Setup → Exportieren → CSV → Speicherort wählen
-- Im Export-Dialog: „Stimmungen", „Werte" und „Patch" aktivieren
+- Im Export-Dialog „Stimmungen“, „Werte“ und „Patch“ aktivieren
 
 ![EOS Export-Dialog](/img/webapp/import-eos/eos-export-dialog.png)
 
-- In LuxStage auf **„Importieren"** klicken — ein Auswahldialog erklärt den Unterschied zwischen „Aus Eos importieren" und „CSV importieren" und öffnet nach Auswahl den Datei-Dialog
-- Exportierte CSV-Datei auswählen
-- Import im Merge-Dialog überprüfen
+## Die geladene Show im Pult prüfen
 
-![Merge-Vorschau](/img/webapp/import-eos/merge-vorschau.png)
+Über den Änderungen stehen der Name der Show, die im Pult geladen ist, und der Name der Show in LuxStage nebeneinander. Bei einer Export-Datei steht dort der Dateiname. So fällt eine falsch geladene Show auf, bevor etwas übernommen wird.
 
-## Merge-Dialog
+## Änderungen anhaken
 
-Der Merge-Dialog zeigt bis zu fünf Gruppen:
+Jede Gruppe lässt sich aufklappen, einzelne Kreise lassen sich an- oder abhaken. Zu Beginn ist nichts angehakt, ein versehentliches „Übernehmen“ ändert also nichts.
 
-- **Neu aktiv** — Kreise, die im Pult neu bespielt werden. Jede Kreisnummer ist anklickbar: ein Klick schließt den Kreis vom Import aus (er wird rot und durchgestrichen dargestellt). Ausgeschlossene Kreise bleiben **dauerhaft** ausgeschlossen — auch bei künftigen Importen —, bis sie wieder angeklickt werden. „Alle übernehmen" / „Keine übernehmen" wählen alle Kreise auf einmal.
-- **Nicht aktiv in der importierten Show** — vormals aktive Kreise, die im aktuellen Export fehlen, zum Beispiel nach dem Aufräumen eines Submasters oder dem Löschen aus den Cues. Durchgestrichene Kreise werden aus dem Einleuchtplan entfernt, ein Klick auf einen Kreis behält ihn. Kreise mit Einbauort (Gassenturm, Zugstange, Standort) bleiben standardmäßig erhalten und tragen ein Orts-Symbol. „Alle entfernen“ / „Alle behalten“ gelten für die ganze Gruppe.
-- **Unverändert** — bereits beschriftete Kreise, die der Import **nicht** überschreibt
-- **Adresse weicht ab** — nur sichtbar, wenn ein Kreis bereits eine DMX-Adresse hat, die vom Export abweicht. Ein Pfeil-Symbol pro Kreis legt fest, ob die alte oder die neue Adresse übernommen wird; „Alle übernehmen" / „Keine übernehmen" gelten für alle abweichenden Adressen auf einmal.
-- **Gerät weicht ab** — funktioniert wie „Adresse weicht ab", nur für die Gerätebezeichnung
+| Gruppe | Wirkung |
+|--------|---------|
+| **Kreise neu gepatcht** | Legt die Kreise mit Adresse und Gerät aus dem Patch an. |
+| **Kreise mit anderer Adresse** | Übernimmt die Adresse aus dem Patch. |
+| **Kreise mit anderem Gerät** | Zusammengefasst nach altem und neuem Gerät, mit den betroffenen Kreisbereichen. Bei vielen gleichen Wechseln reicht ein Haken pro Paar. |
+| **Neue Kreise in der Vorstellung gefunden** | Die Nummer wird gelb. |
+| **Kreise in der Vorstellung nicht mehr verwendet** | Die Kreise sind noch gepatcht, die Nummer wird weiß. Sie bleiben in der Liste. |
+| **Kreise nicht mehr gepatcht** | Angehakte Kreise werden entfernt. Kreise mit Notiz bleiben immer in der Liste. |
+| **Patch-Notes** | Ersetzt die Notiz durch Spalten aus dem Patch, zum Beispiel Label oder Text 1–10. Welche Spalten das sind, wird beim Aufklappen gewählt und mit der Show gespeichert. Die Gel-Spalte füllt auf Wunsch leere Farb-Felder. |
+| **Feste Geräte aus der Vorlage** | Erscheint nur, wenn die Bühnen-Vorlage feste Geräte hat. Füllt leere Gerät-Felder. |
 
-Meldet das Pult für einen Kreis nur den Pult-Typ „Dimmer“, überschreibt das nie ein Gerät, das du eingetragen hast. Ist das Feld leer, steht „Dimmer“ grau als Hinweis. Hat die Bühnen-Vorlage feste Geräte, ergänzt der Haken **Feste Geräte aus Vorlage „…“ ergänzen** leere Geräte-Felder. Mehr dazu unter [Gerät am Kreis](./kanaele#geraet-am-kreis).
+Bei einer leeren Show teilt der Dialog die Kreise in **„In der Vorstellung verwendet“** und **„Nur gepatcht, in der Vorstellung nicht verwendet“**. Gepatcht sind meist deutlich mehr Kreise, als in der Vorstellung verwendet werden.
 
-::: tip Bestehende Notizen bleiben erhalten
-Geräte, Farben und Notizen bleiben in allen Kreisen erhalten. Fehlende Kreise werden neu angelegt. Nicht mehr aktive Kreise entfernt der Import nur, wenn sie in der Gruppe „Nicht aktiv in der importierten Show“ durchgestrichen sind; alle anderen bleiben als inaktiv (weiß) markiert. Das gilt auch beim wiederholten Import (Re-Import) derselben Show. Entfernte Kreise lassen sich mit Rückgängig zurückholen.
-:::
+Meldet das Pult für einen Kreis nur den Pult-Typ „Dimmer“, überschreibt das nie ein eingetragenes Gerät. Mehr dazu unter [Gerät am Kreis](./kanaele#geraet-am-kreis).
 
-::: tip Leere Felder werden automatisch übernommen
-Hat ein Kreis noch keine DMX-Adresse oder kein Gerät eingetragen, übernimmt der Import den Wert aus dem Export automatisch — ganz ohne Rückfrage. Nur bei bereits **vorhandenen, abweichenden** Werten entscheidet die/der Nutzer:in im Merge-Dialog.
-:::
+## Was „in der Vorstellung verwendet“ heißt
 
-Gibt es keine Änderungen gegenüber dem aktuellen Stand, erscheint „Keine Änderungen." — der Import lässt sich trotzdem bestätigen.
+Ein Kreis gilt als verwendet, wenn er in einer Cue oder einem Submaster einen gespeicherten Wert über 0 hat. Presets und Paletten zählen nur, wenn eine Cue oder ein Submaster auf sie verweist. Gelb heißt: Der Kreis wird verwendet, hat aber noch keine Notiz.
 
-- Import mit Klick auf „Importieren" starten
+## Vorherigen Stand zurückholen
 
-## Moving Lights
+Vor jedem Import legt LuxStage eine Version im [Verlauf](./versionsverlauf) an, mit dem Zusatz „vor Import vom Pult“. Nach dem Übernehmen erscheint ein Hinweis mit **„Rückgängig“**, Widerrufen nimmt den Import ebenfalls zurück.
 
-Fixtures mit Pan/Tilt-Funktion (laut Export) gelten als Moving Light. Neu angelegte oder neu aktive Kreise ohne Notiz erhalten automatisch die Notiz „Moving Light" und erscheinen damit grün statt gelb — Moving Lights leuchten pro Show meist viele unterschiedliche Bühnenpositionen aus, eine feste Positions-Notiz ist für sie nicht sinnvoll.
+## Moving Lights automatisch markieren
 
-Alle übrigen gelb markierten Kreise können nun in der Kreistabelle mit Notizen, Farbcode etc. beschriftet werden.
-
-## Direkt vom Pult holen
-
-Nur in der [Desktop-App](/de/webapp/desktop-app): Statt einer CSV-Datei holst du den Patch direkt aus dem Pult. Beim Anlegen einer neuen Show erscheint dieser Weg als erste Wahl in der Frage [„Wie kommen die Kreise herein?“](/de/webapp/shows#wie-kommen-die-kreise-herein). In der Web-App im Browser steht er nicht zur Verfügung — dort brauchst du dafür die Desktop-App.
-
-1. In Eos: Setup › System › Show Control › OSC, „OSC TCP“ aktivieren (Port 3037). Rechner und Pult müssen im selben Netz sein.
-2. In LuxStage auf **„Importieren"** klicken und **„Vom Pult holen"** wählen.
-3. Adresse des Pults eingeben (z. B. `192.168.1.20`) und **„Abrufen"** klicken.
-4. Modus wählen. Die Vorschau zeigt, was sich ändert.
-5. Mit **„Übernehmen"** bestätigen.
-
-| Modus | Wirkung |
-|-------|---------|
-| **Nur Neues** | Legt nur Kreise an, die in der Liste noch fehlen. |
-| **Zusammenführen** | Legt neue Kreise an, aktualisiert Adresse und Gerät. Gel, Position, Notizen und Fotos bleiben. |
-| **Pult spiegeln** | Legt neue Kreise an und entfernt Kreise, die im Pult nicht gepatcht sind. Bestehende Kreise bleiben unverändert, auch Adresse, Gerät und Notiz. Die Anzahl der zu entfernenden Kreise muss ausdrücklich bestätigt werden. |
-
-::: tip Rückgängig möglich
-Der Abgleich läuft wie jede andere Änderung. Du findest ihn im Verlauf und kannst ihn mit Widerrufen zurücknehmen.
-:::
-
-::: info Nur der Patch
-Der Abgleich übernimmt Kreise, Adressen und Geräte. Welche Kreise in Cues und Submastern einen gespeicherten Wert haben, steht im Show-Export. Den holt der Bereich „In der Vorstellung (Cues und Submaster)“ im selben Dialog direkt vom Pult (siehe unten).
-:::
-
-Meldet LuxStage, das Pult habe nicht alle Kreise geliefert, ruf erneut ab.
-
-## Vorstellung abgleichen
-
-Gelb heißt: Der Kreis wird in der Vorstellung verwendet, hat aber noch keine Notiz. Ob ein Kreis verwendet wird, liest LuxStage aus dem Eos-Show-Export (CSV): Jeder Kreis mit einem gespeicherten Wert über 0 in einer Cue oder einem Submaster zählt. Gepatcht sind meist deutlich mehr Kreise, als in der Vorstellung verwendet werden.
-
-**Importieren → Vorstellung abgleichen (Eos-CSV)** gleicht nur diesen Status ab: Kreise, die nicht mehr verwendet werden, werden weiß, neu verwendete werden gelb. Der Abgleich legt keine Kreise an, ändert keine Adressen, Geräte oder Notizen und entfernt nichts. In der Desktop-App geht das ohne Datei: Im Dialog **„Vom Pult holen“** holt der Bereich **„In der Vorstellung (Cues und Submaster)“** den Show-Export direkt vom Pult. **„Vorstellung abgleichen“** setzt nur gelb und weiß, **„Neu einlesen mit Vorschau“** öffnet den Merge-Dialog wie beim CSV-Import, einschließlich Entfernen von Kreisen, die nicht mehr verwendet werden.
+Geräte mit Pan/Tilt gelten laut Export als Moving Light. Neu angelegte Kreise, die in der Vorstellung verwendet werden und keine Notiz haben, erhalten die Notiz „Moving Light“ und erscheinen grün statt gelb. Moving Lights leuchten pro Show meist viele Positionen aus, eine feste Positions-Notiz ist für sie nicht sinnvoll.

@@ -191,7 +191,7 @@ Den Kreis anklicken (aktivieren), dann auf das **×**-Symbol rechts in der Zeile
 - **Nicht in der Vorstellung** – alle weißen Kreise, also Kreise ohne Notiz, die im Pult-Import nicht aktiv sind und keinen Einbauort haben
 - **Alle ohne Notiz** – weiße und gelbe Kreise; sinnvoll, wenn alle Notizen eingetragen sind
 
-Kreise mit Notiz bleiben immer erhalten. Kreise mit Einbauort (Gassenturm, Zugstange, Standort) lassen sich ausnehmen. Rückgängig holt entfernte Kreise zurück. Kreise, die nicht mehr verwendet werden, lassen sich auch direkt beim erneuten [Eos-Import](./import-eos#merge-dialog) entfernen.
+Kreise mit Notiz bleiben immer erhalten. Kreise mit Einbauort (Gassenturm, Zugstange, Standort) lassen sich ausnehmen. Rückgängig holt entfernte Kreise zurück. Kreise, die im Pult nicht mehr gepatcht sind, lassen sich auch direkt beim erneuten [Eos-Import](./import-eos#anderungen-anhaken) entfernen.
 
 ## Kreis einem Einbauort zuweisen
 
