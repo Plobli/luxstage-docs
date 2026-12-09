@@ -66,7 +66,7 @@ The sync works like any other change. It appears in the history and can be undon
 :::
 
 ::: info Patch only
-The console delivers channels, addresses and devices. It does not send cue levels. For those, use the CSV import (above).
+The sync takes over channels, addresses and devices. Which channels have levels in cues and submasters is part of the show export. The "In use (cues and submasters)" section in the same dialog fetches it directly from the console (see below).
 :::
 
 If LuxStage reports that the console did not return all channels, fetch again.
@@ -75,4 +75,4 @@ If LuxStage reports that the console did not return all channels, fetch again.
 
 Yellow means: the channel is in use but has no note yet. LuxStage reads whether a channel is in use from the Eos show export (CSV): every channel with an intensity above 0 in a cue or submaster counts. Usually many more channels are patched than are actually in use.
 
-**Import → Sync in-use status (Eos CSV)** only updates this status: channels no longer in use turn white, channels newly in use turn yellow. It adds no channels, changes no addresses, fixtures or notes, and removes nothing. In the desktop app, the "Fetch from console" dialog also leads to this sync.
+**Import → Sync in-use status (Eos CSV)** only updates this status: channels no longer in use turn white, channels newly in use turn yellow. It adds no channels, changes no addresses, fixtures or notes, and removes nothing. In the desktop app this works without a file: in the **"Fetch from console"** dialog, the **"In use (cues and submasters)"** section fetches the show export directly from the console. **"Sync in-use status"** only sets yellow and white, **"Re-import with preview"** opens the merge dialog as with the CSV import, including removing channels no longer in use.

@@ -66,7 +66,7 @@ Der Abgleich läuft wie jede andere Änderung. Du findest ihn im Verlauf und kan
 :::
 
 ::: info Nur der Patch
-Vom Pult kommen Kreise, Adressen und Geräte. Welche Kreise in Cues und Submastern Pegel haben, liefert das Pult über das Netzwerk nicht. Dafür bleibt der CSV-Import (oben).
+Der Abgleich übernimmt Kreise, Adressen und Geräte. Welche Kreise in Cues und Submastern Pegel haben, steht im Show-Export. Den holt der Bereich „Mitspielen (Cues und Submaster)“ im selben Dialog direkt vom Pult (siehe unten).
 :::
 
 Meldet LuxStage, das Pult habe nicht alle Kreise geliefert, ruf erneut ab.
@@ -75,4 +75,4 @@ Meldet LuxStage, das Pult habe nicht alle Kreise geliefert, ruf erneut ab.
 
 Gelb heißt: Der Kreis spielt mit, hat aber noch keine Notiz. Ob ein Kreis mitspielt, liest LuxStage aus dem Eos-Show-Export (CSV): Jeder Kreis mit Intensität über 0 in einer Stimmung oder einem Submaster zählt. Gepatcht sind meist deutlich mehr Kreise, als tatsächlich mitspielen.
 
-**Importieren → Mitspielen abgleichen (Eos-CSV)** gleicht nur diesen Status ab: Kreise, die nicht mehr mitspielen, werden weiß, Kreise, die neu mitspielen, werden gelb. Der Abgleich legt keine Kreise an, ändert keine Adressen, Geräte oder Notizen und entfernt nichts. In der Desktop-App führt auch der Dialog „Vom Pult holen“ zu diesem Abgleich.
+**Importieren → Mitspielen abgleichen (Eos-CSV)** gleicht nur diesen Status ab: Kreise, die nicht mehr mitspielen, werden weiß, Kreise, die neu mitspielen, werden gelb. Der Abgleich legt keine Kreise an, ändert keine Adressen, Geräte oder Notizen und entfernt nichts. In der Desktop-App geht das ohne Datei: Im Dialog **„Vom Pult holen“** holt der Bereich **„Mitspielen (Cues und Submaster)“** den Show-Export direkt vom Pult. **„Mitspielen abgleichen“** setzt nur gelb und weiß, **„Neu einlesen mit Vorschau“** öffnet den Merge-Dialog wie beim CSV-Import, einschließlich Entfernen nicht mehr mitspielender Kreise.
