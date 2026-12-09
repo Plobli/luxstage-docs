@@ -171,7 +171,7 @@ The **Prio** column sets the focusing order — lower number first. It appears a
 
 Click a column header to sort (click again to change direction). "Sorted by: …" above the table shows the active sort; **Reset** restores the original order. **"Hide channels without notes"** hides all channels without a note.
 
-The note filter above the list shows **With note** (green), **Note missing** (yellow), **In cues** (green and yellow, i.e. all channels used in cues or with a location) or **All**. The number next to each option is the channel count.
+The note filter above the list shows **With note** (green), **Note missing** (yellow), **In the performance** (green and yellow, i.e. all channels used in cues or submasters or with a location) or **All**. The number next to each option is the channel count.
 
 ## Add a channel
 
@@ -189,7 +189,7 @@ Click the channel (to activate it), then click the **×** icon on the right of t
 
 **Clean up** above the channel list removes several channels in one step:
 
-- **In no cue** – all white channels, i.e. channels without a note that are not active in the console import and have no mounting location
+- **Not in the performance** – all white channels, i.e. channels without a note that are not active in the console import and have no mounting location
 - **All without a note** – white and yellow channels; useful once all notes are entered
 
 Channels with a note always stay. Channels with a mounting location (tower, batten, position) can be excluded. Undo restores removed channels. No-longer-active channels can also be removed directly when re-importing from [Eos](./import-eos#merge-dialog).

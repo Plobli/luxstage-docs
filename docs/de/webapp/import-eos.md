@@ -66,13 +66,13 @@ Der Abgleich läuft wie jede andere Änderung. Du findest ihn im Verlauf und kan
 :::
 
 ::: info Nur der Patch
-Der Abgleich übernimmt Kreise, Adressen und Geräte. Welche Kreise in Cues und Submastern einen gespeicherten Wert haben, steht im Show-Export. Den holt der Bereich „In Cues (Cues und Submaster)“ im selben Dialog direkt vom Pult (siehe unten).
+Der Abgleich übernimmt Kreise, Adressen und Geräte. Welche Kreise in Cues und Submastern einen gespeicherten Wert haben, steht im Show-Export. Den holt der Bereich „In der Vorstellung (Cues und Submaster)“ im selben Dialog direkt vom Pult (siehe unten).
 :::
 
 Meldet LuxStage, das Pult habe nicht alle Kreise geliefert, ruf erneut ab.
 
-## In Cues abgleichen
+## Vorstellung abgleichen
 
-Gelb heißt: Der Kreis kommt in Cues vor, hat aber noch keine Notiz. Ob ein Kreis in Cues vorkommt, liest LuxStage aus dem Eos-Show-Export (CSV): Jeder Kreis mit einem gespeicherten Wert über 0 in einer Cue oder einem Submaster zählt. Gepatcht sind meist deutlich mehr Kreise, als tatsächlich in Cues vorkommen.
+Gelb heißt: Der Kreis wird in der Vorstellung verwendet, hat aber noch keine Notiz. Ob ein Kreis verwendet wird, liest LuxStage aus dem Eos-Show-Export (CSV): Jeder Kreis mit einem gespeicherten Wert über 0 in einer Cue oder einem Submaster zählt. Gepatcht sind meist deutlich mehr Kreise, als in der Vorstellung verwendet werden.
 
-**Importieren → In Cues abgleichen (Eos-CSV)** gleicht nur diesen Status ab: Kreise, die in keiner Cue mehr vorkommen, werden weiß, Kreise, die neu in Cues vorkommen, werden gelb. Der Abgleich legt keine Kreise an, ändert keine Adressen, Geräte oder Notizen und entfernt nichts. In der Desktop-App geht das ohne Datei: Im Dialog **„Vom Pult holen“** holt der Bereich **„In Cues (Cues und Submaster)“** den Show-Export direkt vom Pult. **„In Cues abgleichen“** setzt nur gelb und weiß, **„Neu einlesen mit Vorschau“** öffnet den Merge-Dialog wie beim CSV-Import, einschließlich Entfernen von Kreisen, die in keiner Cue mehr vorkommen.
+**Importieren → Vorstellung abgleichen (Eos-CSV)** gleicht nur diesen Status ab: Kreise, die nicht mehr verwendet werden, werden weiß, neu verwendete werden gelb. Der Abgleich legt keine Kreise an, ändert keine Adressen, Geräte oder Notizen und entfernt nichts. In der Desktop-App geht das ohne Datei: Im Dialog **„Vom Pult holen“** holt der Bereich **„In der Vorstellung (Cues und Submaster)“** den Show-Export direkt vom Pult. **„Vorstellung abgleichen“** setzt nur gelb und weiß, **„Neu einlesen mit Vorschau“** öffnet den Merge-Dialog wie beim CSV-Import, einschließlich Entfernen von Kreisen, die nicht mehr verwendet werden.
